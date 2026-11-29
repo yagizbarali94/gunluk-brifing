@@ -1,6 +1,6 @@
 {
- "date": "2026-11-28",
- "generated_at": "2026-11-28T14:33:50+00:00",
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T14:35:23+00:00",
  "mock": false,
  "regime": {
   "label": "Risk-kapalı — savunma modu",
@@ -178,6 +178,14 @@
   ],
   "curve_inverted": false
  },
- "calendar": [],
+ "calendar": [
+  {
+   "date": "2026-12-09",
+   "label": "AVGO bilanço",
+   "days": 10,
+   "date_label": "9 Aralık",
+   "kind": "bilanço"
+  }
+ ],
  "ai": null
 }
