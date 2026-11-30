@@ -1,0 +1,321 @@
+{
+ "date": "2026-11-30",
+ "slot": "reported",
+ "generated_at": "2026-11-30T17:28:24+00:00",
+ "mock": false,
+ "ticker": "PANW",
+ "company": {
+  "name": "Palo Alto Networks, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "market_cap": 334795603968
+ },
+ "why_today": {
+  "reason_code": "mover",
+  "text": "Dün %11.2 yükseldi — büyük hareket"
+ },
+ "price": {
+  "last": 407.79,
+  "change_pct": 10.85
+ },
+ "earnings_calendar": {
+  "last_date": "2026-11-18",
+  "next_date": "2027-02-16",
+  "last_label": "18 Kasım",
+  "next_label": "16 Şubat",
+  "days_to_next": 78,
+  "progress_pct": 13
+ },
+ "kpi": [
+  {
+   "label": "Gelir (çeyrek)",
+   "value": "$3.4B",
+   "sub": "+%39 y/y",
+   "tone": "pos"
+  },
+  {
+   "label": "EPS",
+   "value": "$1.05",
+   "sub": "Beat · beklenti $0.97",
+   "tone": "pos"
+  },
+  {
+   "label": "Brüt marj",
+   "value": "%68.0",
+   "sub": "+0.4 puan ç/ç",
+   "tone": "pos"
+  },
+  {
+   "label": "Serbest nakit akışı",
+   "value": "$1.8B",
+   "sub": "marj %53",
+   "tone": "pos"
+  }
+ ],
+ "karne": {
+  "template": "derin şablon v2",
+  "period_label": "Son bilanço: 18 Kasım",
+  "groups": [
+   {
+    "name": "Büyüme",
+    "rows": [
+     {
+      "metric": "Gelir",
+      "value": "$3.4B",
+      "note": "+%39 y/y",
+      "tone": "green",
+      "spark": [
+       null,
+       null,
+       2.47,
+       2.59,
+       3.0,
+       3.41,
+       3.44
+      ],
+      "spark_unit": "$B gelir"
+     },
+     {
+      "metric": "Net kâr",
+      "value": "$482M",
+      "note": "+%44 y/y",
+      "tone": "green",
+      "spark": [
+       null,
+       null,
+       13.5,
+       16.7,
+       -5.9,
+       -8.3,
+       14.0
+      ],
+      "spark_unit": "% net marj"
+     },
+     {
+      "metric": "EPS",
+      "value": "$1.05",
+      "note": "beklenti $0.97 — üstünde",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "name": "Kârlılık",
+    "rows": [
+     {
+      "metric": "Brüt marj",
+      "value": "%68.0",
+      "note": "+0.4 puan ç/ç",
+      "tone": "green",
+      "spark": [
+       null,
+       null,
+       74.2,
+       73.6,
+       67.6,
+       67.6,
+       68.0
+      ],
+      "spark_unit": "%"
+     },
+     {
+      "metric": "Faaliyet marjı",
+      "value": "%2.8",
+      "note": "-9.7 puan y/y",
+      "tone": "amber",
+      "spark": [
+       null,
+       null,
+       12.5,
+       15.3,
+       -6.1,
+       5.0,
+       2.8
+      ],
+      "spark_unit": "%"
+     }
+    ]
+   },
+   {
+    "name": "Sermaye getirisi",
+    "rows": [
+     {
+      "metric": "ROIC",
+      "value": "%0.4",
+      "note": "yatırılan sermaye getirisi (NOPAT)",
+      "tone": "amber"
+     },
+     {
+      "metric": "Özkaynak getirisi (ROE)",
+      "value": "%2.4",
+      "note": "net kâr / özkaynak",
+      "tone": "amber"
+     },
+     {
+      "metric": "Aktif getirisi (ROA)",
+      "value": "%1.1",
+      "note": "net kâr / toplam varlık",
+      "tone": "amber"
+     }
+    ]
+   },
+   {
+    "name": "Kazanç kalitesi",
+    "rows": [
+     {
+      "metric": "Nakit dönüşümü",
+      "value": "9.38×",
+      "note": "FCF / net kâr (TTM) — 1'e yakın iyi",
+      "tone": "green"
+     },
+     {
+      "metric": "Hisse seyrelmesi",
+      "value": "+%18.2 y/y",
+      "note": "seyreltilmiş hisse sayısı — düşük/negatif iyi",
+      "tone": "amber"
+     },
+     {
+      "metric": "Rule of 40",
+      "value": "74",
+      "note": "büyüme % + FCF marjı — ≥40 kaliteli",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "name": "Bilanço",
+    "rows": [
+     {
+      "metric": "Serbest nakit akışı",
+      "value": "$1.8B",
+      "note": "marj %53",
+      "tone": "green"
+     },
+     {
+      "metric": "Net nakit (nakit − borç)",
+      "value": "$-47M",
+      "note": "nakit $2.6B · borç $2.6B",
+      "tone": "amber"
+     }
+    ]
+   }
+  ]
+ },
+ "valuation": [
+  {
+   "metric": "F/K (cari)",
+   "value": "691.2×",
+   "note": "son 12 ay kazancına göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "F/K (ileri)",
+   "value": "82.8×",
+   "note": "gelecek 12 ay tahminine göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/Satış",
+   "value": "24.2×",
+   "note": "firma değeri / yıllık satış",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/FAVÖK",
+   "value": "185.1×",
+   "note": "firma değeri / FAVÖK",
+   "tone": "gray"
+  },
+  {
+   "metric": "Fiyat/FCF",
+   "value": "78.4×",
+   "note": "piyasa değeri / serbest nakit akışı",
+   "tone": "gray"
+  }
+ ],
+ "beat_history": [
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat"
+ ],
+ "charts": {
+  "revenue": {
+   "labels": [
+    "Apr'25",
+    "Jul'25",
+    "Oct'25",
+    "Jan'26",
+    "Apr'26",
+    "Jul'26",
+    "Oct'26"
+   ],
+   "values": [
+    null,
+    null,
+    2.5,
+    2.6,
+    3.0,
+    3.4,
+    3.4
+   ],
+   "unit": "$B"
+  },
+  "gross_margin": {
+   "labels": [
+    "Apr'25",
+    "Jul'25",
+    "Oct'25",
+    "Jan'26",
+    "Apr'26",
+    "Jul'26",
+    "Oct'26"
+   ],
+   "values": [
+    null,
+    null,
+    74.2,
+    73.6,
+    67.6,
+    67.6,
+    68.0
+   ],
+   "unit": "%"
+  }
+ },
+ "news": [
+  {
+   "headline_tr": "Palo Alto Networks Unit 42 Reports on Rise of AI-Driven Cyberattacks",
+   "source": "fiscal.ai",
+   "published": "2026-11-30",
+   "url": "https://www.pymnts.com/cybersecurity/2026/ai-cyberattacks-leave-businesses-less-time-to-respond/",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Palo Alto Networks Collaborates with Google Cloud and Fujitsu on AI-Driven Security",
+   "source": "fiscal.ai",
+   "published": "2026-11-27",
+   "url": "https://technologymagazine.com/news/behind-fujitsu-and-google-clouds-high-security-ai-alliance",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Palo Alto Networks Sued by Former Executive Over Alleged Accounting Fraud",
+   "source": "fiscal.ai",
+   "published": "2026-11-25",
+   "url": "https://www.marketscreener.com/news/palo-alto-networks-sued-by-ex-executive-over-alleged-accounting-fraud-ce7851d8dd89f02c",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Palo Alto Networks Participates in AmCham Korea AI Roundtable",
+   "source": "fiscal.ai",
+   "published": "2026-11-25",
+   "url": "https://www.koreaherald.com/article/10949349",
+   "sentiment": "neu"
+  }
+ ],
+ "ai": null
+}
