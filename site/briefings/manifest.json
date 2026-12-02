@@ -1,5 +1,19 @@
 [
  {
+  "id": "2026-12-02-upcoming",
+  "date": "2026-12-02",
+  "ticker": "AVGO",
+  "name": "Broadcom Inc.",
+  "slot": "upcoming"
+ },
+ {
+  "id": "2026-12-02-reported",
+  "date": "2026-12-02",
+  "ticker": "CRM",
+  "name": "Salesforce, Inc.",
+  "slot": "reported"
+ },
+ {
   "id": "2026-11-30-upcoming",
   "date": "2026-11-30",
   "ticker": "MDB",
