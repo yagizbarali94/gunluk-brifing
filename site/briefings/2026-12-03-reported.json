@@ -1,0 +1,313 @@
+{
+ "date": "2026-12-03",
+ "slot": "reported",
+ "generated_at": "2026-12-03T05:38:59+00:00",
+ "mock": false,
+ "ticker": "CRM",
+ "company": {
+  "name": "Salesforce, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "market_cap": 158320508928
+ },
+ "why_today": {
+  "reason_code": "earnings",
+  "text": "Dün bilanço açıkladı (2 Aralık)"
+ },
+ "price": {
+  "last": 192.37,
+  "change_pct": -1.61
+ },
+ "earnings_calendar": {
+  "last_date": "2026-12-02",
+  "next_date": null,
+  "last_label": "2 Aralık",
+  "next_label": null,
+  "days_to_next": null,
+  "progress_pct": null
+ },
+ "kpi": [
+  {
+   "label": "Gelir (çeyrek)",
+   "value": "$11.3B",
+   "sub": "+%11 y/y",
+   "tone": "pos"
+  },
+  {
+   "label": "EPS",
+   "value": "$4.14",
+   "sub": "Beat · beklenti $3.45",
+   "tone": "pos"
+  },
+  {
+   "label": "Brüt marj",
+   "value": "%76.7",
+   "sub": "-0.3 puan ç/ç",
+   "tone": "neg"
+  },
+  {
+   "label": "Serbest nakit akışı",
+   "value": "$1.1B",
+   "sub": "marj %10",
+   "tone": "pos"
+  }
+ ],
+ "karne": {
+  "template": "derin şablon v2",
+  "period_label": "Son bilanço: 2 Aralık",
+  "groups": [
+   {
+    "name": "Büyüme",
+    "rows": [
+     {
+      "metric": "Gelir",
+      "value": "$11.3B",
+      "note": "+%11 y/y",
+      "tone": "gray",
+      "spark": [
+       null,
+       10.24,
+       10.26,
+       11.2,
+       11.13,
+       11.35
+      ],
+      "spark_unit": "$B gelir"
+     },
+     {
+      "metric": "Net kâr",
+      "value": "$3.5B",
+      "note": "+%87 y/y",
+      "tone": "green",
+      "spark": [
+       null,
+       18.4,
+       20.3,
+       17.3,
+       18.9,
+       31.1
+      ],
+      "spark_unit": "% net marj"
+     },
+     {
+      "metric": "EPS",
+      "value": "$4.14",
+      "note": "beklenti $3.45 — üstünde",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "name": "Kârlılık",
+    "rows": [
+     {
+      "metric": "Brüt marj",
+      "value": "%76.7",
+      "note": "-0.3 puan ç/ç",
+      "tone": "gray",
+      "spark": [
+       null,
+       78.1,
+       78.0,
+       77.6,
+       76.9,
+       76.7
+      ],
+      "spark_unit": "%"
+     },
+     {
+      "metric": "Faaliyet marjı",
+      "value": "%21.4",
+      "note": "-1.4 puan y/y",
+      "tone": "amber",
+      "spark": [
+       null,
+       22.8,
+       23.9,
+       19.2,
+       21.8,
+       21.4
+      ],
+      "spark_unit": "%"
+     }
+    ]
+   },
+   {
+    "name": "Sermaye getirisi",
+    "rows": [
+     {
+      "metric": "ROIC",
+      "value": "%12.6",
+      "note": "yatırılan sermaye getirisi (NOPAT)",
+      "tone": "gray"
+     },
+     {
+      "metric": "Özkaynak getirisi (ROE)",
+      "value": "%19.4",
+      "note": "net kâr / özkaynak",
+      "tone": "gray"
+     },
+     {
+      "metric": "Aktif getirisi (ROA)",
+      "value": "%5.7",
+      "note": "net kâr / toplam varlık",
+      "tone": "gray"
+     }
+    ]
+   },
+   {
+    "name": "Kazanç kalitesi",
+    "rows": [
+     {
+      "metric": "Nakit dönüşümü",
+      "value": "1.57×",
+      "note": "FCF / net kâr (TTM) — 1'e yakın iyi",
+      "tone": "green"
+     },
+     {
+      "metric": "Hisse seyrelmesi",
+      "value": "veri yok",
+      "note": "seyreltilmiş hisse sayısı — düşük/negatif iyi",
+      "tone": "gray"
+     },
+     {
+      "metric": "Rule of 40",
+      "value": "45",
+      "note": "büyüme % + FCF marjı — ≥40 kaliteli",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "name": "Bilanço",
+    "rows": [
+     {
+      "metric": "Serbest nakit akışı",
+      "value": "$1.1B",
+      "note": "marj %10",
+      "tone": "gray"
+     },
+     {
+      "metric": "Net nakit (nakit − borç)",
+      "value": "$-33.4B",
+      "note": "nakit $8.3B · borç $41.7B",
+      "tone": "amber"
+     }
+    ]
+   }
+  ]
+ },
+ "valuation": [
+  {
+   "metric": "F/K (cari)",
+   "value": "17.5×",
+   "note": "son 12 ay kazancına göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "F/K (ileri)",
+   "value": "12.0×",
+   "note": "gelecek 12 ay tahminine göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/Satış",
+   "value": "4.3×",
+   "note": "firma değeri / yıllık satış",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/FAVÖK",
+   "value": "14.7×",
+   "note": "firma değeri / FAVÖK",
+   "tone": "gray"
+  },
+  {
+   "metric": "Fiyat/FCF",
+   "value": "10.4×",
+   "note": "piyasa değeri / serbest nakit akışı",
+   "tone": "gray"
+  }
+ ],
+ "beat_history": [
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat"
+ ],
+ "charts": {
+  "revenue": {
+   "labels": [
+    "Apr'25",
+    "Jul'25",
+    "Oct'25",
+    "Jan'26",
+    "Apr'26",
+    "Jul'26"
+   ],
+   "values": [
+    null,
+    10.2,
+    10.3,
+    11.2,
+    11.1,
+    11.3
+   ],
+   "unit": "$B"
+  },
+  "gross_margin": {
+   "labels": [
+    "Apr'25",
+    "Jul'25",
+    "Oct'25",
+    "Jan'26",
+    "Apr'26",
+    "Jul'26"
+   ],
+   "values": [
+    null,
+    78.1,
+    78.0,
+    77.6,
+    76.9,
+    76.7
+   ],
+   "unit": "%"
+  }
+ },
+ "news": [
+  {
+   "headline_tr": "Salesforce Reports Fiscal Q3 2027 Financial Results",
+   "source": "fiscal.ai",
+   "published": "2026-12-02",
+   "url": "https://www.marketscreener.com/news/salesforce-lifts-guidance-logs-higher-3q-revenue-as-ai-product-adoption-accelerates-ce7851dcd18cf12c",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Salesforce Launches Missionforce Foundry Platform for Government AI",
+   "source": "fiscal.ai",
+   "published": "2026-12-01",
+   "url": "https://finviz.com/news/428549/salesforce-launches-missionforce-foundry-for-government-ai-development-and-expands-nvidia-collaboration",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Truist Securities Adjusts Price Target on Salesforce to $275 From $300",
+   "source": "fiscal.ai",
+   "published": "2026-12-01",
+   "url": "https://www.marketscreener.com/news/truist-securities-adjusts-price-target-on-salesforce-to-275-from-300-keeps-buy-rating-ce7851dfda8ff32c",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "WhiteBridge Launches 'WhiteBridge for Salesforce' Integration",
+   "source": "fiscal.ai",
+   "published": "2026-11-30",
+   "url": "https://www.einpresswire.com/article/959829727/whitebridge-brings-verified-person-intelligence-to-salesforce-buying-committees",
+   "sentiment": "neu"
+  }
+ ],
+ "ai": null
+}
