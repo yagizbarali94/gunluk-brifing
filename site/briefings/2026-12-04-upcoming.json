@@ -1,0 +1,312 @@
+{
+ "date": "2026-12-04",
+ "slot": "upcoming",
+ "generated_at": "2026-12-04T06:23:05+00:00",
+ "mock": false,
+ "ticker": "AVGO",
+ "company": {
+  "name": "Broadcom Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "market_cap": 1642510548992
+ },
+ "why_today": {
+  "reason_code": "upcoming_earnings",
+  "text": "Bilanço 5 gün sonra açıklanacak (9 Aralık) — beklentileri incele"
+ },
+ "price": {
+  "last": 344.08,
+  "change_pct": 2.88
+ },
+ "earnings_calendar": {
+  "last_date": "2026-09-02",
+  "next_date": "2026-12-09",
+  "last_label": "2 Eylül",
+  "next_label": "9 Aralık",
+  "days_to_next": 5,
+  "progress_pct": 95
+ },
+ "kpi": [
+  {
+   "label": "Gelir (çeyrek)",
+   "value": "$29.6B",
+   "sub": "+%86 y/y",
+   "tone": "pos"
+  },
+  {
+   "label": "EPS",
+   "value": "—",
+   "sub": "veri yok",
+   "tone": "neutral"
+  },
+  {
+   "label": "Brüt marj",
+   "value": "%69.1",
+   "sub": "-0.3 puan ç/ç",
+   "tone": "neg"
+  },
+  {
+   "label": "Serbest nakit akışı",
+   "value": "$13.7B",
+   "sub": "marj %46",
+   "tone": "pos"
+  }
+ ],
+ "karne": {
+  "template": "derin şablon v2",
+  "period_label": "Son bilanço: 2 Eylül",
+  "groups": [
+   {
+    "name": "Büyüme",
+    "rows": [
+     {
+      "metric": "Gelir",
+      "value": "$29.6B",
+      "note": "+%86 y/y",
+      "tone": "green",
+      "spark": [
+       null,
+       15.95,
+       18.02,
+       19.31,
+       22.19,
+       29.59
+      ],
+      "spark_unit": "$B gelir"
+     },
+     {
+      "metric": "Net kâr",
+      "value": "$13.1B",
+      "note": "+%216 y/y",
+      "tone": "green",
+      "spark": [
+       null,
+       26.0,
+       47.3,
+       38.1,
+       42.0,
+       44.2
+      ],
+      "spark_unit": "% net marj"
+     },
+     {
+      "metric": "EPS",
+      "value": "veri yok",
+      "note": "veri yok",
+      "tone": "gray"
+     }
+    ]
+   },
+   {
+    "name": "Kârlılık",
+    "rows": [
+     {
+      "metric": "Brüt marj",
+      "value": "%69.1",
+      "note": "-0.3 puan ç/ç",
+      "tone": "amber",
+      "spark": [
+       null,
+       67.1,
+       68.0,
+       68.1,
+       69.5,
+       69.1
+      ],
+      "spark_unit": "%"
+     },
+     {
+      "metric": "Faaliyet marjı",
+      "value": "%54.3",
+      "note": "+16.2 puan y/y",
+      "tone": "green",
+      "spark": [
+       null,
+       38.1,
+       42.5,
+       44.9,
+       48.9,
+       54.3
+      ],
+      "spark_unit": "%"
+     }
+    ]
+   },
+   {
+    "name": "Sermaye getirisi",
+    "rows": [
+     {
+      "metric": "ROIC",
+      "value": "%23.5",
+      "note": "yatırılan sermaye getirisi (NOPAT)",
+      "tone": "green"
+     },
+     {
+      "metric": "Özkaynak getirisi (ROE)",
+      "value": "%44.2",
+      "note": "net kâr / özkaynak",
+      "tone": "green"
+     },
+     {
+      "metric": "Aktif getirisi (ROA)",
+      "value": "%15.4",
+      "note": "net kâr / toplam varlık",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "name": "Kazanç kalitesi",
+    "rows": [
+     {
+      "metric": "Nakit dönüşümü",
+      "value": "1.03×",
+      "note": "FCF / net kâr (TTM) — 1'e yakın iyi",
+      "tone": "green"
+     },
+     {
+      "metric": "Hisse seyrelmesi",
+      "value": "+%0.6 y/y",
+      "note": "seyreltilmiş hisse sayısı — düşük/negatif iyi",
+      "tone": "gray"
+     },
+     {
+      "metric": "Rule of 40",
+      "value": "130",
+      "note": "büyüme % + FCF marjı — ≥40 kaliteli",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "name": "Bilanço",
+    "rows": [
+     {
+      "metric": "Serbest nakit akışı",
+      "value": "$13.7B",
+      "note": "marj %46",
+      "tone": "green"
+     },
+     {
+      "metric": "Net nakit (nakit − borç)",
+      "value": "$-35.4B",
+      "note": "nakit $24.0B · borç $59.4B",
+      "tone": "amber"
+     }
+    ]
+   }
+  ]
+ },
+ "valuation": [
+  {
+   "metric": "F/K (cari)",
+   "value": "41.7×",
+   "note": "son 12 ay kazancına göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "F/K (ileri)",
+   "value": "17.8×",
+   "note": "gelecek 12 ay tahminine göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/Satış",
+   "value": "18.8×",
+   "note": "firma değeri / yıllık satış",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/FAVÖK",
+   "value": "32.1×",
+   "note": "firma değeri / FAVÖK",
+   "tone": "gray"
+  },
+  {
+   "metric": "Fiyat/FCF",
+   "value": "41.7×",
+   "note": "piyasa değeri / serbest nakit akışı",
+   "tone": "gray"
+  }
+ ],
+ "beat_history": [
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat"
+ ],
+ "charts": {
+  "revenue": {
+   "labels": [
+    "Apr'25",
+    "Jul'25",
+    "Oct'25",
+    "Jan'26",
+    "Apr'26",
+    "Jul'26"
+   ],
+   "values": [
+    null,
+    16.0,
+    18.0,
+    19.3,
+    22.2,
+    29.6
+   ],
+   "unit": "$B"
+  },
+  "gross_margin": {
+   "labels": [
+    "Apr'25",
+    "Jul'25",
+    "Oct'25",
+    "Jan'26",
+    "Apr'26",
+    "Jul'26"
+   ],
+   "values": [
+    null,
+    67.1,
+    68.0,
+    68.1,
+    69.5,
+    69.1
+   ],
+   "unit": "%"
+  }
+ },
+ "news": [
+  {
+   "headline_tr": "Infomina Appointed Exclusive Distributor for Broadcom Software in Asia-Pacific",
+   "source": "fiscal.ai",
+   "published": "2026-12-03",
+   "url": "https://themalaysianreserve.com/2026/12/03/infomina-named-exclusive-distributor-for-broadcom-software-in-15-asia-pacific-markets/",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Mizuho Lowers Broadcom Price Target to $475",
+   "source": "fiscal.ai",
+   "published": "2026-12-02",
+   "url": "https://robinhood.com/us/en/stocks/AVGO/",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Oppenheimer Projects Upside for Broadcom Ahead of Earnings",
+   "source": "fiscal.ai",
+   "published": "2026-12-02",
+   "url": "https://www.moomoo.com/news/post/1006466573/broadcom-poised-for-quarterly-beat-amid-robust-ai-demand-oppenheimer",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "IFI CLAIMS Patent Services Reports Decline in Broadcom Patent Holdings",
+   "source": "fiscal.ai",
+   "published": "2026-12-02",
+   "url": "https://www.prnewswire.com/news-releases/ifi-ranks-sp-100-companies-by-global-patent-holdings-302954716.html",
+   "sentiment": "neu"
+  }
+ ],
+ "ai": null
+}
