@@ -1,0 +1,305 @@
+{
+ "date": "2026-12-06",
+ "slot": "reported",
+ "generated_at": "2026-12-06T14:43:27+00:00",
+ "mock": false,
+ "ticker": "NOW",
+ "company": {
+  "name": "ServiceNow, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "market_cap": 87662469120
+ },
+ "why_today": {
+  "reason_code": "rotation",
+  "text": "Sıralı rotasyon — düzenli check-up"
+ },
+ "price": {
+  "last": 84.46,
+  "change_pct": -3.77
+ },
+ "earnings_calendar": {
+  "last_date": "2026-10-28",
+  "next_date": "2027-01-27",
+  "last_label": "28 Ekim",
+  "next_label": "27 Ocak",
+  "days_to_next": 52,
+  "progress_pct": 43
+ },
+ "kpi": [
+  {
+   "label": "Gelir (çeyrek)",
+   "value": "$4.1B",
+   "sub": "+%21 y/y",
+   "tone": "pos"
+  },
+  {
+   "label": "EPS",
+   "value": "$1.00",
+   "sub": "Miss · beklenti $1.02",
+   "tone": "neg"
+  },
+  {
+   "label": "Brüt marj",
+   "value": "%70.5",
+   "sub": "-0.2 puan ç/ç",
+   "tone": "neg"
+  },
+  {
+   "label": "Serbest nakit akışı",
+   "value": "$748M",
+   "sub": "marj %18",
+   "tone": "pos"
+  }
+ ],
+ "karne": {
+  "template": "derin şablon v2",
+  "period_label": "Son bilanço: 28 Ekim",
+  "groups": [
+   {
+    "name": "Büyüme",
+    "rows": [
+     {
+      "metric": "Gelir",
+      "value": "$4.1B",
+      "note": "+%21 y/y",
+      "tone": "green",
+      "spark": [
+       3.41,
+       3.57,
+       3.77,
+       3.99,
+       4.11
+      ],
+      "spark_unit": "$B gelir"
+     },
+     {
+      "metric": "Net kâr",
+      "value": "$277M",
+      "note": "-%45 y/y",
+      "tone": "amber",
+      "spark": [
+       14.7,
+       11.2,
+       12.4,
+       7.5,
+       6.7
+      ],
+      "spark_unit": "% net marj"
+     },
+     {
+      "metric": "EPS",
+      "value": "$1.00",
+      "note": "beklenti $1.02 — altında",
+      "tone": "amber"
+     }
+    ]
+   },
+   {
+    "name": "Kârlılık",
+    "rows": [
+     {
+      "metric": "Brüt marj",
+      "value": "%70.5",
+      "note": "-0.2 puan ç/ç",
+      "tone": "gray",
+      "spark": [
+       77.3,
+       76.6,
+       75.1,
+       70.7,
+       70.5
+      ],
+      "spark_unit": "%"
+     },
+     {
+      "metric": "Faaliyet marjı",
+      "value": "%9.4",
+      "note": "-7.4 puan y/y",
+      "tone": "amber",
+      "spark": [
+       16.8,
+       12.4,
+       13.3,
+       4.1,
+       9.4
+      ],
+      "spark_unit": "%"
+     }
+    ]
+   },
+   {
+    "name": "Sermaye getirisi",
+    "rows": [
+     {
+      "metric": "ROIC",
+      "value": "%7.9",
+      "note": "yatırılan sermaye getirisi (NOPAT)",
+      "tone": "amber"
+     },
+     {
+      "metric": "Özkaynak getirisi (ROE)",
+      "value": "%11.8",
+      "note": "net kâr / özkaynak",
+      "tone": "gray"
+     },
+     {
+      "metric": "Aktif getirisi (ROA)",
+      "value": "%4.6",
+      "note": "net kâr / toplam varlık",
+      "tone": "gray"
+     }
+    ]
+   },
+   {
+    "name": "Kazanç kalitesi",
+    "rows": [
+     {
+      "metric": "Nakit dönüşümü",
+      "value": "3.29×",
+      "note": "FCF / net kâr (TTM) — 1'e yakın iyi",
+      "tone": "green"
+     },
+     {
+      "metric": "Hisse seyrelmesi",
+      "value": "veri yok",
+      "note": "seyreltilmiş hisse sayısı — düşük/negatif iyi",
+      "tone": "gray"
+     },
+     {
+      "metric": "Rule of 40",
+      "value": "51",
+      "note": "büyüme % + FCF marjı — ≥40 kaliteli",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "name": "Bilanço",
+    "rows": [
+     {
+      "metric": "Serbest nakit akışı",
+      "value": "$748M",
+      "note": "marj %18",
+      "tone": "green"
+     },
+     {
+      "metric": "Net nakit (nakit − borç)",
+      "value": "$-6.0B",
+      "note": "nakit $2.4B · borç $8.4B",
+      "tone": "amber"
+     }
+    ]
+   }
+  ]
+ },
+ "valuation": [
+  {
+   "metric": "F/K (cari)",
+   "value": "60.8×",
+   "note": "son 12 ay kazancına göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "F/K (ileri)",
+   "value": "17.6×",
+   "note": "gelecek 12 ay tahminine göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/Satış",
+   "value": "5.9×",
+   "note": "firma değeri / yıllık satış",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/FAVÖK",
+   "value": "28.3×",
+   "note": "firma değeri / FAVÖK",
+   "tone": "gray"
+  },
+  {
+   "metric": "Fiyat/FCF",
+   "value": "18.5×",
+   "note": "piyasa değeri / serbest nakit akışı",
+   "tone": "gray"
+  }
+ ],
+ "beat_history": [
+  "inline",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "inline",
+  "beat",
+  "miss"
+ ],
+ "charts": {
+  "revenue": {
+   "labels": [
+    "Sep'25",
+    "Dec'25",
+    "Mar'26",
+    "Jun'26",
+    "Sep'26"
+   ],
+   "values": [
+    3.4,
+    3.6,
+    3.8,
+    4.0,
+    4.1
+   ],
+   "unit": "$B"
+  },
+  "gross_margin": {
+   "labels": [
+    "Sep'25",
+    "Dec'25",
+    "Mar'26",
+    "Jun'26",
+    "Sep'26"
+   ],
+   "values": [
+    77.3,
+    76.6,
+    75.1,
+    70.7,
+    70.5
+   ],
+   "unit": "%"
+  }
+ },
+ "news": [
+  {
+   "headline_tr": "ServiceNow and UKG Collaborate to Integrate Agentic AI",
+   "source": "fiscal.ai",
+   "published": "2026-12-05",
+   "url": "https://stockanalysis.com/private/ukg/",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "ServiceNow Stock Declines Amid Legal Probe and Analyst Price Target Cut",
+   "source": "fiscal.ai",
+   "published": "2026-12-04",
+   "url": "https://www.streetinsider.com/Press+Releases?before_id=26161942",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "ServiceNow Partners with TBM Council to Integrate Global Standards into AI Platform",
+   "source": "fiscal.ai",
+   "published": "2026-12-03",
+   "url": "https://www.einpresswire.com/article/960439474/tbm-council-and-servicenow-embed-global-tbm-standards-in-servicenow-ai-platform",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "NowVertical Group Inc. Announces 2026 Annual General Meeting Results and Management Changes",
+   "source": "fiscal.ai",
+   "published": "2026-12-02",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3413456/0/en/nowvertical-group-announces-results-of-2026-annual-general-meeting-and-strategic-leadership-changes.html",
+   "sentiment": "neu"
+  }
+ ],
+ "ai": null
+}

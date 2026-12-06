@@ -1,6 +1,6 @@
 {
- "date": "2026-12-05",
- "generated_at": "2026-12-05T14:44:14+00:00",
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T14:43:34+00:00",
  "mock": false,
  "regime": {
   "label": "Nötr — kararsız",
@@ -182,7 +182,7 @@
   {
    "date": "2026-12-09",
    "label": "AVGO bilanço",
-   "days": 4,
+   "days": 3,
    "date_label": "9 Aralık",
    "kind": "bilanço"
   }
