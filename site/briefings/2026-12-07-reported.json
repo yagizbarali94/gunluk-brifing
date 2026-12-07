@@ -1,0 +1,313 @@
+{
+ "date": "2026-12-07",
+ "slot": "reported",
+ "generated_at": "2026-12-07T17:35:46+00:00",
+ "mock": false,
+ "ticker": "VRT",
+ "company": {
+  "name": "Vertiv Holdings, LLC",
+  "sector": "Industrials",
+  "industry": "Electrical Equipment & Parts",
+  "market_cap": 66884993024
+ },
+ "why_today": {
+  "reason_code": "mover",
+  "text": "Dün %9.3 düştü — büyük hareket"
+ },
+ "price": {
+  "last": 173.7,
+  "change_pct": -8.36
+ },
+ "earnings_calendar": {
+  "last_date": "2026-10-28",
+  "next_date": "2027-02-10",
+  "last_label": "28 Ekim",
+  "next_label": "10 Şubat",
+  "days_to_next": 65,
+  "progress_pct": 38
+ },
+ "kpi": [
+  {
+   "label": "Gelir (çeyrek)",
+   "value": "$4.3B",
+   "sub": "+%61 y/y",
+   "tone": "pos"
+  },
+  {
+   "label": "EPS",
+   "value": "$2.21",
+   "sub": "Beat · beklenti $1.82",
+   "tone": "pos"
+  },
+  {
+   "label": "Brüt marj",
+   "value": "%38.1",
+   "sub": "+0.4 puan ç/ç",
+   "tone": "pos"
+  },
+  {
+   "label": "Serbest nakit akışı",
+   "value": "$652M",
+   "sub": "marj %15",
+   "tone": "pos"
+  }
+ ],
+ "karne": {
+  "template": "derin şablon v2",
+  "period_label": "Son bilanço: 28 Ekim",
+  "groups": [
+   {
+    "name": "Büyüme",
+    "rows": [
+     {
+      "metric": "Gelir",
+      "value": "$4.3B",
+      "note": "+%61 y/y",
+      "tone": "green",
+      "spark": [
+       null,
+       2.68,
+       2.88,
+       2.65,
+       3.27,
+       4.31
+      ],
+      "spark_unit": "$B gelir"
+     },
+     {
+      "metric": "Net kâr",
+      "value": "$764M",
+      "note": "+%92 y/y",
+      "tone": "green",
+      "spark": [
+       null,
+       14.9,
+       15.5,
+       14.7,
+       15.2,
+       17.7
+      ],
+      "spark_unit": "% net marj"
+     },
+     {
+      "metric": "EPS",
+      "value": "$2.21",
+      "note": "beklenti $1.82 — üstünde",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "name": "Kârlılık",
+    "rows": [
+     {
+      "metric": "Brüt marj",
+      "value": "%38.1",
+      "note": "+0.4 puan ç/ç",
+      "tone": "green",
+      "spark": [
+       null,
+       37.8,
+       38.9,
+       37.7,
+       37.7,
+       38.1
+      ],
+      "spark_unit": "%"
+     },
+     {
+      "metric": "Faaliyet marjı",
+      "value": "%23.0",
+      "note": "+2.5 puan y/y",
+      "tone": "green",
+      "spark": [
+       null,
+       20.5,
+       21.1,
+       16.4,
+       19.5,
+       23.0
+      ],
+      "spark_unit": "%"
+     }
+    ]
+   },
+   {
+    "name": "Sermaye getirisi",
+    "rows": [
+     {
+      "metric": "ROIC",
+      "value": "%24.2",
+      "note": "yatırılan sermaye getirisi (NOPAT)",
+      "tone": "green"
+     },
+     {
+      "metric": "Özkaynak getirisi (ROE)",
+      "value": "%46.6",
+      "note": "net kâr / özkaynak",
+      "tone": "green"
+     },
+     {
+      "metric": "Aktif getirisi (ROA)",
+      "value": "%11.9",
+      "note": "net kâr / toplam varlık",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "name": "Kazanç kalitesi",
+    "rows": [
+     {
+      "metric": "Nakit dönüşümü",
+      "value": "1.48×",
+      "note": "FCF / net kâr (TTM) — 1'e yakın iyi",
+      "tone": "green"
+     },
+     {
+      "metric": "Hisse seyrelmesi",
+      "value": "+%0.4 y/y",
+      "note": "seyreltilmiş hisse sayısı — düşük/negatif iyi",
+      "tone": "gray"
+     },
+     {
+      "metric": "Rule of 40",
+      "value": "85",
+      "note": "büyüme % + FCF marjı — ≥40 kaliteli",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "name": "Bilanço",
+    "rows": [
+     {
+      "metric": "Serbest nakit akışı",
+      "value": "$652M",
+      "note": "marj %15",
+      "tone": "green"
+     },
+     {
+      "metric": "Net nakit (nakit − borç)",
+      "value": "$156M",
+      "note": "nakit $3.5B · borç $3.4B",
+      "tone": "green"
+     }
+    ]
+   }
+  ]
+ },
+ "valuation": [
+  {
+   "metric": "F/K (cari)",
+   "value": "32.5×",
+   "note": "son 12 ay kazancına göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "F/K (ileri)",
+   "value": "17.6×",
+   "note": "gelecek 12 ay tahminine göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/Satış",
+   "value": "5.6×",
+   "note": "firma değeri / yıllık satış",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/FAVÖK",
+   "value": "23.0×",
+   "note": "firma değeri / FAVÖK",
+   "tone": "gray"
+  },
+  {
+   "metric": "Fiyat/FCF",
+   "value": "21.5×",
+   "note": "piyasa değeri / serbest nakit akışı",
+   "tone": "gray"
+  }
+ ],
+ "beat_history": [
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat"
+ ],
+ "charts": {
+  "revenue": {
+   "labels": [
+    "Jun'25",
+    "Sep'25",
+    "Dec'25",
+    "Mar'26",
+    "Jun'26",
+    "Sep'26"
+   ],
+   "values": [
+    null,
+    2.7,
+    2.9,
+    2.6,
+    3.3,
+    4.3
+   ],
+   "unit": "$B"
+  },
+  "gross_margin": {
+   "labels": [
+    "Jun'25",
+    "Sep'25",
+    "Dec'25",
+    "Mar'26",
+    "Jun'26",
+    "Sep'26"
+   ],
+   "values": [
+    null,
+    37.8,
+    38.9,
+    37.7,
+    37.7,
+    38.1
+   ],
+   "unit": "%"
+  }
+ },
+ "news": [
+  {
+   "headline_tr": "JPMorgan Adjusts Price Target on Vertiv Holdings to $233 From $240",
+   "source": "fiscal.ai",
+   "published": "2026-12-07",
+   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-vertiv-holdings-to-233-from-240-ce7851d3db8cfe22",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "BMO Capital and Jefferies Adjust Price Targets for Vertiv Holdings",
+   "source": "fiscal.ai",
+   "published": "2026-12-04",
+   "url": "https://www.moomoo.com/stock/VRT-US?chain_id=Name1K9-3FXPhg.1lh5hr0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2F09901-HK%22%7D",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Jefferies Adjusts Price Target on Vertiv Holdings to $210 From $265",
+   "source": "fiscal.ai",
+   "published": "2026-12-04",
+   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-vertiv-holdings-to-210-from-265-ce7851d2da89fe22",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Vertiv Holdings Director Edward L. Monser Sells Shares",
+   "source": "fiscal.ai",
+   "published": "2026-12-04",
+   "url": "https://www.moomoo.com/stock/VRT-US?chain_id=Name1K9-3FXPhg.1lh444g&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FCARR-US%22%7D",
+   "sentiment": "neu"
+  }
+ ],
+ "ai": null
+}
