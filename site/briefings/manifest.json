@@ -1,5 +1,19 @@
 [
  {
+  "id": "2026-12-08-upcoming",
+  "date": "2026-12-08",
+  "ticker": "AVGO",
+  "name": "Broadcom Inc.",
+  "slot": "upcoming"
+ },
+ {
+  "id": "2026-12-08-reported",
+  "date": "2026-12-08",
+  "ticker": "DDOG",
+  "name": "Datadog, Inc.",
+  "slot": "reported"
+ },
+ {
   "id": "2026-12-07-upcoming",
   "date": "2026-12-07",
   "ticker": "AVGO",
