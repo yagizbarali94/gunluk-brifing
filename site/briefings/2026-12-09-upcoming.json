@@ -1,0 +1,269 @@
+{
+ "date": "2026-12-09",
+ "slot": "upcoming",
+ "generated_at": "2026-12-09T19:28:27+00:00",
+ "mock": false,
+ "ticker": "ORCL",
+ "company": {
+  "name": "Oracle Corporation",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "market_cap": 304989765632
+ },
+ "why_today": {
+  "reason_code": "upcoming_earnings",
+  "text": "Bilanço 5 gün sonra açıklanacak (14 Aralık) — beklentileri incele"
+ },
+ "price": {
+  "last": 97.82,
+  "change_pct": 1.99
+ },
+ "earnings_calendar": {
+  "last_date": "2026-09-10",
+  "next_date": "2026-12-14",
+  "last_label": "10 Eylül",
+  "next_label": "14 Aralık",
+  "days_to_next": 5,
+  "progress_pct": 95
+ },
+ "kpi": [
+  {
+   "label": "Gelir (çeyrek)",
+   "value": "veri yok",
+   "sub": "y/y veri yok",
+   "tone": "neutral"
+  },
+  {
+   "label": "EPS",
+   "value": "$1.92",
+   "sub": "Beat · beklenti $1.74",
+   "tone": "pos"
+  },
+  {
+   "label": "Brüt marj",
+   "value": "veri yok",
+   "sub": "ç/ç veri yok",
+   "tone": "neutral"
+  },
+  {
+   "label": "Serbest nakit akışı",
+   "value": "$-5.4B",
+   "sub": "marj veri yok",
+   "tone": "neg"
+  }
+ ],
+ "karne": {
+  "template": "derin şablon v2",
+  "period_label": "Son bilanço: 10 Eylül",
+  "groups": [
+   {
+    "name": "Büyüme",
+    "rows": [
+     {
+      "metric": "Gelir",
+      "value": "veri yok",
+      "note": "y/y veri yok",
+      "tone": "gray",
+      "spark": [],
+      "spark_unit": "$B gelir"
+     },
+     {
+      "metric": "Net kâr",
+      "value": "$4.8B",
+      "note": "+%63 y/y",
+      "tone": "green",
+      "spark": [],
+      "spark_unit": "% net marj"
+     },
+     {
+      "metric": "EPS",
+      "value": "$1.92",
+      "note": "beklenti $1.74 — üstünde",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "name": "Kârlılık",
+    "rows": [
+     {
+      "metric": "Brüt marj",
+      "value": "veri yok",
+      "note": "ç/ç veri yok",
+      "tone": "gray",
+      "spark": [],
+      "spark_unit": "%"
+     },
+     {
+      "metric": "Faaliyet marjı",
+      "value": "veri yok",
+      "note": "y/y veri yok",
+      "tone": "gray",
+      "spark": [],
+      "spark_unit": "%"
+     }
+    ]
+   },
+   {
+    "name": "Sermaye getirisi",
+    "rows": [
+     {
+      "metric": "ROIC",
+      "value": "%12.2",
+      "note": "yatırılan sermaye getirisi (NOPAT)",
+      "tone": "gray"
+     },
+     {
+      "metric": "Özkaynak getirisi (ROE)",
+      "value": "%41.2",
+      "note": "net kâr / özkaynak",
+      "tone": "green"
+     },
+     {
+      "metric": "Aktif getirisi (ROA)",
+      "value": "%6.4",
+      "note": "net kâr / toplam varlık",
+      "tone": "gray"
+     }
+    ]
+   },
+   {
+    "name": "Kazanç kalitesi",
+    "rows": [
+     {
+      "metric": "Nakit dönüşümü",
+      "value": "-1.52×",
+      "note": "FCF / net kâr (TTM) — 1'e yakın iyi",
+      "tone": "amber"
+     },
+     {
+      "metric": "Hisse seyrelmesi",
+      "value": "veri yok",
+      "note": "seyreltilmiş hisse sayısı — düşük/negatif iyi",
+      "tone": "gray"
+     },
+     {
+      "metric": "Rule of 40",
+      "value": "veri yok",
+      "note": "büyüme % + FCF marjı — ≥40 kaliteli",
+      "tone": "gray"
+     }
+    ]
+   },
+   {
+    "name": "Bilanço",
+    "rows": [
+     {
+      "metric": "Serbest nakit akışı",
+      "value": "$-5.4B",
+      "note": "marj veri yok",
+      "tone": "gray"
+     },
+     {
+      "metric": "Net nakit (nakit − borç)",
+      "value": "$-119.6B",
+      "note": "nakit $36.4B · borç $155.9B",
+      "tone": "amber"
+     }
+    ]
+   }
+  ]
+ },
+ "valuation": [
+  {
+   "metric": "F/K (cari)",
+   "value": "15.0×",
+   "note": "son 12 ay kazancına göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "F/K (ileri)",
+   "value": "8.9×",
+   "note": "gelecek 12 ay tahminine göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/Satış",
+   "value": "6.0×",
+   "note": "firma değeri / yıllık satış",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/FAVÖK",
+   "value": "12.5×",
+   "note": "firma değeri / FAVÖK",
+   "tone": "gray"
+  },
+  {
+   "metric": "Fiyat/FCF",
+   "value": "veri yok",
+   "note": "piyasa değeri / serbest nakit akışı",
+   "tone": "gray"
+  }
+ ],
+ "beat_history": [
+  "miss",
+  "miss",
+  "beat",
+  "miss",
+  "beat",
+  "beat",
+  "beat",
+  "beat"
+ ],
+ "charts": {
+  "revenue": {
+   "labels": [
+    "Aug'25",
+    "Nov'25",
+    "Feb'26",
+    "May'26",
+    "Aug'26"
+   ],
+   "values": [],
+   "unit": "$B"
+  },
+  "gross_margin": {
+   "labels": [
+    "Aug'25",
+    "Nov'25",
+    "Feb'26",
+    "May'26",
+    "Aug'26"
+   ],
+   "values": [],
+   "unit": "%"
+  }
+ },
+ "news": [
+  {
+   "headline_tr": "Oppenheimer Adjusts Price Target on Oracle to $225",
+   "source": "fiscal.ai",
+   "published": "2026-12-09",
+   "url": "https://www.marketscreener.com/news/oppenheimer-adjusts-price-target-on-oracle-to-225-from-275-maintains-outperform-rating-ce7850dbd88bf220",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Oracle Commodity Holding Corp. Receives TSX Venture Exchange Approval for Amended Royalty Agreement",
+   "source": "fiscal.ai",
+   "published": "2026-12-09",
+   "url": "https://www.newsfilecorp.com/news/mining-metals",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Truist Initiates Oracle at Buy With $150 Price Target",
+   "source": "fiscal.ai",
+   "published": "2026-12-09",
+   "url": "https://www.marketscreener.com/news/truist-initiates-oracle-at-buy-with-150-price-target-ce7850dad08af32c",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Oracle Co-CEO Discusses AI Strategy and Political Climate",
+   "source": "fiscal.ai",
+   "published": "2026-12-08",
+   "url": "https://www.morningstar.com/news/dow-jones/202612086865/oracle-co-ceo-isnt-concerned-about-political-shifts-around-ai",
+   "sentiment": "neu"
+  }
+ ],
+ "ai": null
+}

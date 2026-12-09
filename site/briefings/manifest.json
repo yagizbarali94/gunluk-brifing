@@ -1,5 +1,19 @@
 [
  {
+  "id": "2026-12-09-upcoming",
+  "date": "2026-12-09",
+  "ticker": "ORCL",
+  "name": "Oracle Corporation",
+  "slot": "upcoming"
+ },
+ {
+  "id": "2026-12-09-reported",
+  "date": "2026-12-09",
+  "ticker": "AVGO",
+  "name": "Broadcom Inc.",
+  "slot": "reported"
+ },
+ {
   "id": "2026-12-08-upcoming",
   "date": "2026-12-08",
   "ticker": "AVGO",
