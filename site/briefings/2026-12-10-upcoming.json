@@ -1,0 +1,269 @@
+{
+ "date": "2026-12-10",
+ "slot": "upcoming",
+ "generated_at": "2026-12-10T21:25:23+00:00",
+ "mock": false,
+ "ticker": "ORCL",
+ "company": {
+  "name": "Oracle Corporation",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "market_cap": 301669449728
+ },
+ "why_today": {
+  "reason_code": "upcoming_earnings",
+  "text": "Bilanço 4 gün sonra açıklanacak (14 Aralık) — beklentileri incele"
+ },
+ "price": {
+  "last": 96.76,
+  "change_pct": -4.34
+ },
+ "earnings_calendar": {
+  "last_date": "2026-09-10",
+  "next_date": "2026-12-14",
+  "last_label": "10 Eylül",
+  "next_label": "14 Aralık",
+  "days_to_next": 4,
+  "progress_pct": 96
+ },
+ "kpi": [
+  {
+   "label": "Gelir (çeyrek)",
+   "value": "veri yok",
+   "sub": "y/y veri yok",
+   "tone": "neutral"
+  },
+  {
+   "label": "EPS",
+   "value": "$1.92",
+   "sub": "Beat · beklenti $1.74",
+   "tone": "pos"
+  },
+  {
+   "label": "Brüt marj",
+   "value": "veri yok",
+   "sub": "ç/ç veri yok",
+   "tone": "neutral"
+  },
+  {
+   "label": "Serbest nakit akışı",
+   "value": "$-5.4B",
+   "sub": "marj veri yok",
+   "tone": "neg"
+  }
+ ],
+ "karne": {
+  "template": "derin şablon v2",
+  "period_label": "Son bilanço: 10 Eylül",
+  "groups": [
+   {
+    "name": "Büyüme",
+    "rows": [
+     {
+      "metric": "Gelir",
+      "value": "veri yok",
+      "note": "y/y veri yok",
+      "tone": "gray",
+      "spark": [],
+      "spark_unit": "$B gelir"
+     },
+     {
+      "metric": "Net kâr",
+      "value": "$4.8B",
+      "note": "+%63 y/y",
+      "tone": "green",
+      "spark": [],
+      "spark_unit": "% net marj"
+     },
+     {
+      "metric": "EPS",
+      "value": "$1.92",
+      "note": "beklenti $1.74 — üstünde",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "name": "Kârlılık",
+    "rows": [
+     {
+      "metric": "Brüt marj",
+      "value": "veri yok",
+      "note": "ç/ç veri yok",
+      "tone": "gray",
+      "spark": [],
+      "spark_unit": "%"
+     },
+     {
+      "metric": "Faaliyet marjı",
+      "value": "veri yok",
+      "note": "y/y veri yok",
+      "tone": "gray",
+      "spark": [],
+      "spark_unit": "%"
+     }
+    ]
+   },
+   {
+    "name": "Sermaye getirisi",
+    "rows": [
+     {
+      "metric": "ROIC",
+      "value": "%12.2",
+      "note": "yatırılan sermaye getirisi (NOPAT)",
+      "tone": "gray"
+     },
+     {
+      "metric": "Özkaynak getirisi (ROE)",
+      "value": "%41.2",
+      "note": "net kâr / özkaynak",
+      "tone": "green"
+     },
+     {
+      "metric": "Aktif getirisi (ROA)",
+      "value": "%6.4",
+      "note": "net kâr / toplam varlık",
+      "tone": "gray"
+     }
+    ]
+   },
+   {
+    "name": "Kazanç kalitesi",
+    "rows": [
+     {
+      "metric": "Nakit dönüşümü",
+      "value": "-1.52×",
+      "note": "FCF / net kâr (TTM) — 1'e yakın iyi",
+      "tone": "amber"
+     },
+     {
+      "metric": "Hisse seyrelmesi",
+      "value": "veri yok",
+      "note": "seyreltilmiş hisse sayısı — düşük/negatif iyi",
+      "tone": "gray"
+     },
+     {
+      "metric": "Rule of 40",
+      "value": "veri yok",
+      "note": "büyüme % + FCF marjı — ≥40 kaliteli",
+      "tone": "gray"
+     }
+    ]
+   },
+   {
+    "name": "Bilanço",
+    "rows": [
+     {
+      "metric": "Serbest nakit akışı",
+      "value": "$-5.4B",
+      "note": "marj veri yok",
+      "tone": "gray"
+     },
+     {
+      "metric": "Net nakit (nakit − borç)",
+      "value": "$-119.6B",
+      "note": "nakit $36.4B · borç $155.9B",
+      "tone": "amber"
+     }
+    ]
+   }
+  ]
+ },
+ "valuation": [
+  {
+   "metric": "F/K (cari)",
+   "value": "14.8×",
+   "note": "son 12 ay kazancına göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "F/K (ileri)",
+   "value": "8.8×",
+   "note": "gelecek 12 ay tahminine göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/Satış",
+   "value": "6.1×",
+   "note": "firma değeri / yıllık satış",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/FAVÖK",
+   "value": "12.7×",
+   "note": "firma değeri / FAVÖK",
+   "tone": "gray"
+  },
+  {
+   "metric": "Fiyat/FCF",
+   "value": "veri yok",
+   "note": "piyasa değeri / serbest nakit akışı",
+   "tone": "gray"
+  }
+ ],
+ "beat_history": [
+  "miss",
+  "miss",
+  "beat",
+  "miss",
+  "beat",
+  "beat",
+  "beat",
+  "beat"
+ ],
+ "charts": {
+  "revenue": {
+   "labels": [
+    "Aug'25",
+    "Nov'25",
+    "Feb'26",
+    "May'26",
+    "Aug'26"
+   ],
+   "values": [],
+   "unit": "$B"
+  },
+  "gross_margin": {
+   "labels": [
+    "Aug'25",
+    "Nov'25",
+    "Feb'26",
+    "May'26",
+    "Aug'26"
+   ],
+   "values": [],
+   "unit": "%"
+  }
+ },
+ "news": [
+  {
+   "headline_tr": "Brilliant Integrates Hiring Intelligence with Oracle Fusion Cloud Recruiting",
+   "source": "fiscal.ai",
+   "published": "2026-12-10",
+   "url": "https://www.einnews.com/pr_news/961477975/brilliant-extends-hiring-intelligence-to-oracle-fusion-cloud-recruiting-with-applicantx-fraud-defense-integration",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Oracle Named a Leader in 2026 Gartner Magic Quadrant for CSP AI-Enabled Marketing and Sales Solutions",
+   "source": "fiscal.ai",
+   "published": "2026-12-10",
+   "url": "https://www.prnewswire.com/news-releases/oracle-named-a-leader-in-the-2026-gartner-magic-quadrant-for-csp-ai-enabled-marketing-and-sales-solutions-302962748.html",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "WEKA Validates AI Inference Performance on Oracle Cloud Infrastructure",
+   "source": "fiscal.ai",
+   "published": "2026-12-10",
+   "url": "https://www.ilganjeju.com/news/articleView.html?idxno=147351",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "SolarWinds Expands Database Monitoring for Oracle Cloud Infrastructure",
+   "source": "fiscal.ai",
+   "published": "2026-12-10",
+   "url": "https://www.varindia.com/news/solarwinds-announces-expansion-of-database-observability-to-oracle-cloud-infrastructure",
+   "sentiment": "neu"
+  }
+ ],
+ "ai": null
+}
