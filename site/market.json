@@ -1,6 +1,6 @@
 {
- "date": "2026-12-11",
- "generated_at": "2026-12-11T22:27:29+00:00",
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T21:06:02+00:00",
  "mock": false,
  "regime": {
   "label": "Risk-kapalı — savunma modu",
@@ -154,7 +154,7 @@
    {
     "metric": "Dolar endeksi (DXY)",
     "value": "105.5",
-    "note": "son 1 ay +%3.5",
+    "note": "son 1 ay +%3.6",
     "tone": "gray"
    },
    {
@@ -165,8 +165,8 @@
    },
    {
     "metric": "Petrol (WTI)",
-    "value": "$76.9",
-    "note": "son 1 ay -%26.1",
+    "value": "$77.2",
+    "note": "son 1 ay -%25.9",
     "tone": "gray"
    },
    {
