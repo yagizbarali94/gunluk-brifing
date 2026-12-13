@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-13",
+ "slot": "reported",
+ "generated_at": "2026-12-13T20:24:35+00:00",
+ "mock": false,
+ "ticker": "CRM",
+ "company": {
+  "name": "Salesforce, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "market_cap": 130981806080
+ },
+ "why_today": {
+  "reason_code": "rotation",
+  "text": "Sıralı rotasyon — düzenli check-up"
+ },
+ "price": {
+  "last": 164.55,
+  "change_pct": -2.29
+ },
+ "earnings_calendar": {
+  "last_date": "2026-12-02",
+  "next_date": "2027-02-24",
+  "last_label": "2 Aralık",
+  "next_label": "24 Şubat",
+  "days_to_next": 73,
+  "progress_pct": 13
+ },
+ "kpi": [
+  {
+   "label": "Gelir (çeyrek)",
+   "value": "veri yok",
+   "sub": "y/y veri yok",
+   "tone": "neutral"
+  },
+  {
+   "label": "EPS",
+   "value": "$4.14",
+   "sub": "Beat · beklenti $3.45",
+   "tone": "pos"
+  },
+  {
+   "label": "Brüt marj",
+   "value": "veri yok",
+   "sub": "ç/ç veri yok",
+   "tone": "neutral"
+  },
+  {
+   "label": "Serbest nakit akışı",
+   "value": "$1.1B",
+   "sub": "marj veri yok",
+   "tone": "pos"
+  }
+ ],
+ "karne": {
+  "template": "derin şablon v2",
+  "period_label": "Son bilanço: 2 Aralık",
+  "groups": [
+   {
+    "name": "Büyüme",
+    "rows": [
+     {
+      "metric": "Gelir",
+      "value": "veri yok",
+      "note": "y/y veri yok",
+      "tone": "gray",
+      "spark": [],
+      "spark_unit": "$B gelir"
+     },
+     {
+      "metric": "Net kâr",
+      "value": "$3.5B",
+      "note": "+%87 y/y",
+      "tone": "green",
+      "spark": [],
+      "spark_unit": "% net marj"
+     },
+     {
+      "metric": "EPS",
+      "value": "$4.14",
+      "note": "beklenti $3.45 — üstünde",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "name": "Kârlılık",
+    "rows": [
+     {
+      "metric": "Brüt marj",
+      "value": "veri yok",
+      "note": "ç/ç veri yok",
+      "tone": "gray",
+      "spark": [],
+      "spark_unit": "%"
+     },
+     {
+      "metric": "Faaliyet marjı",
+      "value": "veri yok",
+      "note": "y/y veri yok",
+      "tone": "gray",
+      "spark": [],
+      "spark_unit": "%"
+     }
+    ]
+   },
+   {
+    "name": "Sermaye getirisi",
+    "rows": [
+     {
+      "metric": "ROIC",
+      "value": "%12.6",
+      "note": "yatırılan sermaye getirisi (NOPAT)",
+      "tone": "gray"
+     },
+     {
+      "metric": "Özkaynak getirisi (ROE)",
+      "value": "%19.0",
+      "note": "net kâr / özkaynak",
+      "tone": "gray"
+     },
+     {
+      "metric": "Aktif getirisi (ROA)",
+      "value": "%5.9",
+      "note": "net kâr / toplam varlık",
+      "tone": "gray"
+     }
+    ]
+   },
+   {
+    "name": "Kazanç kalitesi",
+    "rows": [
+     {
+      "metric": "Nakit dönüşümü",
+      "value": "1.57×",
+      "note": "FCF / net kâr (TTM) — 1'e yakın iyi",
+      "tone": "green"
+     },
+     {
+      "metric": "Hisse seyrelmesi",
+      "value": "veri yok",
+      "note": "seyreltilmiş hisse sayısı — düşük/negatif iyi",
+      "tone": "gray"
+     },
+     {
+      "metric": "Rule of 40",
+      "value": "veri yok",
+      "note": "büyüme % + FCF marjı — ≥40 kaliteli",
+      "tone": "gray"
+     }
+    ]
+   },
+   {
+    "name": "Bilanço",
+    "rows": [
+     {
+      "metric": "Serbest nakit akışı",
+      "value": "$1.1B",
+      "note": "marj veri yok",
+      "tone": "gray"
+     },
+     {
+      "metric": "Net nakit (nakit − borç)",
+      "value": "$-33.4B",
+      "note": "nakit $8.3B · borç $41.7B",
+      "tone": "amber"
+     }
+    ]
+   }
+  ]
+ },
+ "valuation": [
+  {
+   "metric": "F/K (cari)",
+   "value": "14.7×",
+   "note": "son 12 ay kazancına göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "F/K (ileri)",
+   "value": "10.2×",
+   "note": "gelecek 12 ay tahminine göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/Satış",
+   "value": "3.7×",
+   "note": "firma değeri / yıllık satış",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/FAVÖK",
+   "value": "12.7×",
+   "note": "firma değeri / FAVÖK",
+   "tone": "gray"
+  },
+  {
+   "metric": "Fiyat/FCF",
+   "value": "8.6×",
+   "note": "piyasa değeri / serbest nakit akışı",
+   "tone": "gray"
+  }
+ ],
+ "beat_history": [
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat"
+ ],
+ "charts": {
+  "revenue": {
+   "labels": [
+    "Apr'25",
+    "Jul'25",
+    "Oct'25",
+    "Jan'26",
+    "Apr'26",
+    "Jul'26"
+   ],
+   "values": [],
+   "unit": "$B"
+  },
+  "gross_margin": {
+   "labels": [
+    "Apr'25",
+    "Jul'25",
+    "Oct'25",
+    "Jan'26",
+    "Apr'26",
+    "Jul'26"
+   ],
+   "values": [],
+   "unit": "%"
+  }
+ },
+ "news": [
+  {
+   "headline_tr": "Salesforce Invests in Pulse Platform LLC",
+   "source": "fiscal.ai",
+   "published": "2026-12-10",
+   "url": "https://www.einnews.com/pr_news/961307289/pulse-announces-investment-from-salesforce-to-bring-agentic-ai-and-modern-operations-to-home-based-care",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Salesforce Releases Seventh Edition of Small and Medium Business Trends Report",
+   "source": "fiscal.ai",
+   "published": "2026-12-09",
+   "url": "https://www.einpresswire.com/article/961442743/mike-koenigs-urges-founders-to-build-ai-agents-with-their-teams-as-salesforce-survey-finds-expertise-gap",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Google Cloud and Salesforce Announce 'Geminiforce' Strategic Partnership",
+   "source": "fiscal.ai",
+   "published": "2026-12-09",
+   "url": "https://www.prnewswire.com/news-releases/google-cloud-and-salesforce-launch-geminiforce-so-sellers-can-prep-pitch-and-follow-up-without-switching-apps-302962210.html",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Salesforce Reports Third-Quarter Fiscal 2027 Financial Results",
+   "source": "fiscal.ai",
+   "published": "2026-12-09",
+   "url": "https://www.cantechletter.com/2026/12/salesforce-nysecrm-buy-sell-or-hold/",
+   "sentiment": "neu"
+  }
+ ],
+ "ai": null
+}
