@@ -1,22 +1,22 @@
 {
  "date": "2026-12-16",
  "slot": "reported",
- "generated_at": "2026-12-16T01:36:22+00:00",
+ "generated_at": "2026-12-16T16:20:24+00:00",
  "mock": false,
  "ticker": "ORCL",
  "company": {
   "name": "Oracle Corporation",
   "sector": "Technology",
   "industry": "Software - Infrastructure",
-  "market_cap": 337710120960
+  "market_cap": 336619241472
  },
  "why_today": {
   "reason_code": "earnings",
   "text": "2 gün önce bilanço açıkladı (14 Aralık)"
  },
  "price": {
-  "last": 108.32,
-  "change_pct": 8.31
+  "last": 107.97,
+  "change_pct": 0.93
  },
  "earnings_calendar": {
   "last_date": "2026-12-14",
@@ -172,13 +172,13 @@
  "valuation": [
   {
    "metric": "F/K (cari)",
-   "value": "18.5×",
+   "value": "16.8×",
    "note": "son 12 ay kazancına göre",
    "tone": "gray"
   },
   {
    "metric": "F/K (ileri)",
-   "value": "10.0×",
+   "value": "9.9×",
    "note": "gelecek 12 ay tahminine göre",
    "tone": "gray"
   },
@@ -237,31 +237,31 @@
  },
  "news": [
   {
-   "headline_tr": "Oracle Launches New Purchasing Model for AI and Cloud Portfolio",
+   "headline_tr": "Oracle Collaborates with ObvioHealth for Clinical Trial Solutions",
    "source": "fiscal.ai",
-   "published": "2026-12-15",
-   "url": "https://www.marketscreener.com/news/oracle-launches-new-purchasing-model-for-ai-and-cloud-portfolio-ce7850ded089f42c",
+   "published": "2026-12-16",
+   "url": "https://www.prnewswire.com/news-releases/obviogo-brings-critical-decentralized-trial-capabilities-to-oracle-clinical-one-302967004.html",
    "sentiment": "neu"
   },
   {
-   "headline_tr": "Oracle Reports Fiscal Q2 2027 Financial Results",
+   "headline_tr": "Oracle Advances Financial Transparency for the City of Bettendorf",
    "source": "fiscal.ai",
-   "published": "2026-12-14",
-   "url": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html",
+   "published": "2026-12-16",
+   "url": "https://www.prnewswire.com/news-releases/oracle-advances-financial-transparency-and-efficiency-for-city-of-bettendorf-302968650.html",
    "sentiment": "neu"
   },
   {
-   "headline_tr": "Mizuho Adjusts Price Target for Oracle",
+   "headline_tr": "Oracle Releases VirtualBox Security Update Amid Reported Layoffs",
    "source": "fiscal.ai",
-   "published": "2026-12-11",
-   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-oracle-to-250-from-320-ce7850d9d98bf324",
+   "published": "2026-12-16",
+   "url": "https://lxer.com/module/newswire/view/370301/index.html",
    "sentiment": "neu"
   },
   {
-   "headline_tr": "Oracle Named a Leader in 2026 Gartner Magic Quadrant for CRM Customer Engagement Center",
+   "headline_tr": "Oracle and Microsoft Deploy Oracle Database@Azure for MBRHE",
    "source": "fiscal.ai",
-   "published": "2026-12-11",
-   "url": "https://www.prnewswire.com/news-releases/oracle-named-a-leader-in-the-2026-gartner-magic-quadrant-for-the-crm-customer-engagement-center-302964634.html",
+   "published": "2026-12-16",
+   "url": "https://www.prnewswire.com/il/news-releases/mohammed-bin-rashid-housing-establishment-builds-a-unified-cloud-and-ai-ready-foundation-for-citizen-services-with-cloud4c-part-of-capgemini-302968920.html",
    "sentiment": "neu"
   }
  ],

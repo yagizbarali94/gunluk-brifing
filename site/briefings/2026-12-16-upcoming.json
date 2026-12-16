@@ -1,22 +1,22 @@
 {
  "date": "2026-12-16",
  "slot": "upcoming",
- "generated_at": "2026-12-16T01:36:20+00:00",
+ "generated_at": "2026-12-16T16:20:23+00:00",
  "mock": false,
  "ticker": "MU",
  "company": {
   "name": "Micron Technology, Inc.",
   "sector": "Technology",
   "industry": "Semiconductors",
-  "market_cap": 843551277056
+  "market_cap": 890520535040
  },
  "why_today": {
   "reason_code": "upcoming_earnings",
   "text": "Bilanço yarın açıklanacak (17 Aralık) — beklentileri incele"
  },
  "price": {
-  "last": 743.26,
-  "change_pct": -1.38
+  "last": 784.65,
+  "change_pct": 5.75
  },
  "earnings_calendar": {
   "last_date": "2026-09-30",
@@ -172,13 +172,13 @@
  "valuation": [
   {
    "metric": "F/K (cari)",
-   "value": "10.0×",
+   "value": "10.5×",
    "note": "son 12 ay kazancına göre",
    "tone": "gray"
   },
   {
    "metric": "F/K (ileri)",
-   "value": "3.6×",
+   "value": "3.9×",
    "note": "gelecek 12 ay tahminine göre",
    "tone": "gray"
   },
@@ -196,7 +196,7 @@
   },
   {
    "metric": "Fiyat/FCF",
-   "value": "14.3×",
+   "value": "15.1×",
    "note": "piyasa değeri / serbest nakit akışı",
    "tone": "gray"
   }
@@ -237,6 +237,13 @@
  },
  "news": [
   {
+   "headline_tr": "Micron and Apple Expand Strategic Partnership with $8.5 Billion Commitment",
+   "source": "fiscal.ai",
+   "published": "2026-12-16",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422694/14450/en/micron-and-apple-expand-partnership-with-american-made-memory.html",
+   "sentiment": "neu"
+  },
+  {
    "headline_tr": "Micron Technology Officer Proposes Sale of Common Stock",
    "source": "fiscal.ai",
    "published": "2026-12-14",
@@ -255,13 +262,6 @@
    "source": "fiscal.ai",
    "published": "2026-12-14",
    "url": "https://www.marketscreener.com/news/wedbush-cuts-price-target-on-micron-technology-to-1-200-from-1-400-keeps-outperform-rating-ce7850ded98bf121",
-   "sentiment": "neu"
-  },
-  {
-   "headline_tr": "Micron Technology to Dispatch Qualified Samples of LPDDR6 Memory",
-   "source": "fiscal.ai",
-   "published": "2026-12-11",
-   "url": "https://www.marketscreener.com/news/micron-technology-to-dispatch-qualified-samples-of-lpddr6-memory-ce7850d8df8df324",
    "sentiment": "neu"
   }
  ],
