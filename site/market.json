@@ -1,6 +1,6 @@
 {
- "date": "2026-12-14",
- "generated_at": "2026-12-14T23:31:46+00:00",
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T01:36:28+00:00",
  "mock": false,
  "regime": {
   "label": "Risk-kapalı — savunma modu",
@@ -12,33 +12,33 @@
    {
     "ticker": "^GSPC",
     "name": "S&P 500",
-    "last": 6984.58,
-    "chg_1d": -1.15,
+    "last": 6893.46,
+    "chg_1d": -1.3,
     "above_50": false,
     "above_200": false,
-    "from_high": -10.7,
+    "from_high": -11.8,
     "state": "düşüş trendi",
     "tone": "amber"
    },
    {
     "ticker": "^NDX",
     "name": "Nasdaq 100",
-    "last": 25951.63,
-    "chg_1d": -1.37,
+    "last": 25728.48,
+    "chg_1d": -0.86,
     "above_50": false,
     "above_200": false,
-    "from_high": -16.9,
+    "from_high": -17.6,
     "state": "düşüş trendi",
     "tone": "amber"
    },
    {
     "ticker": "^RUT",
     "name": "Russell 2000",
-    "last": 2620.58,
-    "chg_1d": -0.97,
+    "last": 2585.55,
+    "chg_1d": -1.34,
     "above_50": false,
     "above_200": false,
-    "from_high": -14.6,
+    "from_high": -15.7,
     "state": "düşüş trendi",
     "tone": "amber"
    }
@@ -47,12 +47,12 @@
   "total": 3
  },
  "fear": {
-  "vix": 24.61,
-  "vix3m": 25.06,
+  "vix": 25.4,
+  "vix3m": 25.83,
   "zone": "tedbirli",
   "term": "contango",
   "tone": "gray",
-  "vix_chg_5d": 5.8
+  "vix_chg_5d": 16.4
  },
  "breadth": {
   "rsp_3m": -0.6,
@@ -141,20 +141,20 @@
   "rows": [
    {
     "metric": "10 yıllık faiz",
-    "value": "%4.86",
-    "note": "son 1 ay -%0.7",
+    "value": "%4.84",
+    "note": "son 1 ay -%2.3",
     "tone": "gray"
    },
    {
     "metric": "Getiri eğrisi (10Y − 3ay)",
-    "value": "+0.60 puan",
+    "value": "+0.57 puan",
     "note": "normal (pozitif)",
     "tone": "gray"
    },
    {
     "metric": "Dolar endeksi (DXY)",
-    "value": "105.9",
-    "note": "son 1 ay +%4.1",
+    "value": "105.8",
+    "note": "son 1 ay +%3.9",
     "tone": "gray"
    },
    {
@@ -165,8 +165,8 @@
    },
    {
     "metric": "Petrol (WTI)",
-    "value": "$77.3",
-    "note": "son 1 ay -%19.9",
+    "value": "$76.0",
+    "note": "son 1 ay -%20.9",
     "tone": "gray"
    },
    {
