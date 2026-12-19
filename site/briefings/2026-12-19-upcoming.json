@@ -1,0 +1,313 @@
+{
+ "date": "2026-12-19",
+ "slot": "upcoming",
+ "generated_at": "2026-12-19T11:02:47+00:00",
+ "mock": false,
+ "ticker": "CRWD",
+ "company": {
+  "name": "CrowdStrike Holdings, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "market_cap": 262946406400
+ },
+ "why_today": {
+  "reason_code": "mover",
+  "text": "Dün %5.8 yükseldi — büyük hareket"
+ },
+ "price": {
+  "last": 255.14,
+  "change_pct": 5.74
+ },
+ "earnings_calendar": {
+  "last_date": "2026-11-23",
+  "next_date": "2027-03-02",
+  "last_label": "23 Kasım",
+  "next_label": "2 Mart",
+  "days_to_next": 73,
+  "progress_pct": 26
+ },
+ "kpi": [
+  {
+   "label": "Gelir (çeyrek)",
+   "value": "$1.6B",
+   "sub": "+%28 y/y",
+   "tone": "pos"
+  },
+  {
+   "label": "EPS",
+   "value": "$0.34",
+   "sub": "Beat · beklenti $0.31",
+   "tone": "pos"
+  },
+  {
+   "label": "Brüt marj",
+   "value": "veri yok",
+   "sub": "ç/ç veri yok",
+   "tone": "neutral"
+  },
+  {
+   "label": "Serbest nakit akışı",
+   "value": "$376M",
+   "sub": "marj %24",
+   "tone": "pos"
+  }
+ ],
+ "karne": {
+  "template": "derin şablon v2",
+  "period_label": "Son bilanço: 23 Kasım",
+  "groups": [
+   {
+    "name": "Büyüme",
+    "rows": [
+     {
+      "metric": "Gelir",
+      "value": "$1.6B",
+      "note": "+%28 y/y",
+      "tone": "green",
+      "spark": [
+       null,
+       1.23,
+       1.31,
+       1.39,
+       1.47,
+       1.58
+      ],
+      "spark_unit": "$B gelir"
+     },
+     {
+      "metric": "Net kâr",
+      "value": "veri yok",
+      "note": "y/y veri yok",
+      "tone": "gray",
+      "spark": [
+       null,
+       -2.8,
+       4.5,
+       2.0,
+       0.4,
+       null
+      ],
+      "spark_unit": "% net marj"
+     },
+     {
+      "metric": "EPS",
+      "value": "$0.34",
+      "note": "beklenti $0.31 — üstünde",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "name": "Kârlılık",
+    "rows": [
+     {
+      "metric": "Brüt marj",
+      "value": "veri yok",
+      "note": "ç/ç veri yok",
+      "tone": "gray",
+      "spark": [
+       null,
+       75.1,
+       76.1,
+       75.3,
+       74.6,
+       null
+      ],
+      "spark_unit": "%"
+     },
+     {
+      "metric": "Faaliyet marjı",
+      "value": "veri yok",
+      "note": "y/y veri yok",
+      "tone": "gray",
+      "spark": [
+       null,
+       -5.6,
+       1.1,
+       -2.2,
+       -2.3,
+       null
+      ],
+      "spark_unit": "%"
+     }
+    ]
+   },
+   {
+    "name": "Sermaye getirisi",
+    "rows": [
+     {
+      "metric": "ROIC",
+      "value": "veri yok",
+      "note": "yatırılan sermaye getirisi (NOPAT)",
+      "tone": "gray"
+     },
+     {
+      "metric": "Özkaynak getirisi (ROE)",
+      "value": "%2.3",
+      "note": "net kâr / özkaynak",
+      "tone": "amber"
+     },
+     {
+      "metric": "Aktif getirisi (ROA)",
+      "value": "%-0.4",
+      "note": "net kâr / toplam varlık",
+      "tone": "amber"
+     }
+    ]
+   },
+   {
+    "name": "Kazanç kalitesi",
+    "rows": [
+     {
+      "metric": "Nakit dönüşümü",
+      "value": "veri yok",
+      "note": "FCF / net kâr (TTM) — 1'e yakın iyi",
+      "tone": "gray"
+     },
+     {
+      "metric": "Hisse seyrelmesi",
+      "value": "+%4.7 y/y",
+      "note": "seyreltilmiş hisse sayısı — düşük/negatif iyi",
+      "tone": "amber"
+     },
+     {
+      "metric": "Rule of 40",
+      "value": "55",
+      "note": "büyüme % + FCF marjı — ≥40 kaliteli",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "name": "Bilanço",
+    "rows": [
+     {
+      "metric": "Serbest nakit akışı",
+      "value": "$376M",
+      "note": "marj %24",
+      "tone": "green"
+     },
+     {
+      "metric": "Net nakit (nakit − borç)",
+      "value": "$4.2B",
+      "note": "nakit $5.0B · borç $820M",
+      "tone": "green"
+     }
+    ]
+   }
+  ]
+ },
+ "valuation": [
+  {
+   "metric": "F/K (cari)",
+   "value": "1962.6×",
+   "note": "son 12 ay kazancına göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "F/K (ileri)",
+   "value": "153.7×",
+   "note": "gelecek 12 ay tahminine göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/Satış",
+   "value": "45.0×",
+   "note": "firma değeri / yıllık satış",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/FAVÖK",
+   "value": "1347.1×",
+   "note": "firma değeri / FAVÖK",
+   "tone": "gray"
+  },
+  {
+   "metric": "Fiyat/FCF",
+   "value": "172.7×",
+   "note": "piyasa değeri / serbest nakit akışı",
+   "tone": "gray"
+  }
+ ],
+ "beat_history": [
+  "beat",
+  "beat",
+  "beat",
+  "inline",
+  "inline",
+  "beat",
+  "beat",
+  "beat"
+ ],
+ "charts": {
+  "revenue": {
+   "labels": [
+    "Jul'25",
+    "Oct'25",
+    "Jan'26",
+    "Apr'26",
+    "Jul'26",
+    "Oct'26"
+   ],
+   "values": [
+    null,
+    1.2,
+    1.3,
+    1.4,
+    1.5,
+    1.6
+   ],
+   "unit": "$B"
+  },
+  "gross_margin": {
+   "labels": [
+    "Jul'25",
+    "Oct'25",
+    "Jan'26",
+    "Apr'26",
+    "Jul'26",
+    "Oct'26"
+   ],
+   "values": [
+    null,
+    75.1,
+    76.1,
+    75.3,
+    74.6,
+    null
+   ],
+   "unit": "%"
+  }
+ },
+ "news": [
+  {
+   "headline_tr": "Wells Fargo Adjusts Price Target on CrowdStrike Holdings to $280 From $265",
+   "source": "fiscal.ai",
+   "published": "2026-12-18",
+   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-crowdstrike-holdings-to-280-from-265-ce7850d2d889f121",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "CrowdStrike Holdings CEO George Kurtz Sells Shares Worth $4.66 Million",
+   "source": "fiscal.ai",
+   "published": "2026-12-18",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/insider-von-crowdstrike-holdings-verkaufte-laut-aktuellem-sec-bericht-aktien-im-wert-von-4-661-870-u-ce7850ddd181f624",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "CrowdStrike to Integrate Falcon Platform Into Perplexity Computer",
+   "source": "fiscal.ai",
+   "published": "2026-12-16",
+   "url": "https://www.marketscreener.com/news/crowdstrike-to-integrate-falcon-platform-into-perplexity-computer-ce7850dcd981f221",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "CrowdStrike CEO George Kurtz Sells $4.65 Million in Company Shares",
+   "source": "fiscal.ai",
+   "published": "2026-12-16",
+   "url": "https://www.marketscreener.com/news/crowdstrike-holdings-insider-sold-shares-worth-4-654-806-according-to-a-recent-sec-filing-ce7850dfde81f22d",
+   "sentiment": "neu"
+  }
+ ],
+ "ai": null
+}
