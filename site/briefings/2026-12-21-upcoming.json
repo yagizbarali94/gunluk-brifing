@@ -1,0 +1,313 @@
+{
+ "date": "2026-12-21",
+ "slot": "upcoming",
+ "generated_at": "2026-12-21T13:35:22+00:00",
+ "mock": false,
+ "ticker": "DDOG",
+ "company": {
+  "name": "Datadog, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "market_cap": 73334964224
+ },
+ "why_today": {
+  "reason_code": "rotation",
+  "text": "Sıralı rotasyon — düzenli check-up"
+ },
+ "price": {
+  "last": 203.12,
+  "change_pct": -0.39
+ },
+ "earnings_calendar": {
+  "last_date": "2026-11-04",
+  "next_date": "2027-02-11",
+  "last_label": "4 Kasım",
+  "next_label": "11 Şubat",
+  "days_to_next": 52,
+  "progress_pct": 47
+ },
+ "kpi": [
+  {
+   "label": "Gelir (çeyrek)",
+   "value": "$1.2B",
+   "sub": "+%35 y/y",
+   "tone": "pos"
+  },
+  {
+   "label": "EPS",
+   "value": "$0.81",
+   "sub": "Beat · beklenti $0.64",
+   "tone": "pos"
+  },
+  {
+   "label": "Brüt marj",
+   "value": "%80.2",
+   "sub": "+1.6 puan ç/ç",
+   "tone": "pos"
+  },
+  {
+   "label": "Serbest nakit akışı",
+   "value": "$251M",
+   "sub": "marj %21",
+   "tone": "pos"
+  }
+ ],
+ "karne": {
+  "template": "derin şablon v2",
+  "period_label": "Son bilanço: 4 Kasım",
+  "groups": [
+   {
+    "name": "Büyüme",
+    "rows": [
+     {
+      "metric": "Gelir",
+      "value": "$1.2B",
+      "note": "+%35 y/y",
+      "tone": "green",
+      "spark": [
+       null,
+       0.89,
+       0.95,
+       1.01,
+       1.12,
+       1.2
+      ],
+      "spark_unit": "$B gelir"
+     },
+     {
+      "metric": "Net kâr",
+      "value": "$118M",
+      "note": "+%249 y/y",
+      "tone": "green",
+      "spark": [
+       null,
+       3.8,
+       4.9,
+       5.2,
+       4.0,
+       9.9
+      ],
+      "spark_unit": "% net marj"
+     },
+     {
+      "metric": "EPS",
+      "value": "$0.81",
+      "note": "beklenti $0.64 — üstünde",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "name": "Kârlılık",
+    "rows": [
+     {
+      "metric": "Brüt marj",
+      "value": "%80.2",
+      "note": "+1.6 puan ç/ç",
+      "tone": "green",
+      "spark": [
+       null,
+       80.1,
+       80.4,
+       79.2,
+       78.6,
+       80.2
+      ],
+      "spark_unit": "%"
+     },
+     {
+      "metric": "Faaliyet marjı",
+      "value": "%6.3",
+      "note": "+7.0 puan y/y",
+      "tone": "green",
+      "spark": [
+       null,
+       -0.7,
+       0.8,
+       0.7,
+       0.7,
+       6.3
+      ],
+      "spark_unit": "%"
+     }
+    ]
+   },
+   {
+    "name": "Sermaye getirisi",
+    "rows": [
+     {
+      "metric": "ROIC",
+      "value": "%5.0",
+      "note": "yatırılan sermaye getirisi (NOPAT)",
+      "tone": "amber"
+     },
+     {
+      "metric": "Özkaynak getirisi (ROE)",
+      "value": "%6.4",
+      "note": "net kâr / özkaynak",
+      "tone": "amber"
+     },
+     {
+      "metric": "Aktif getirisi (ROA)",
+      "value": "%0.9",
+      "note": "net kâr / toplam varlık",
+      "tone": "amber"
+     }
+    ]
+   },
+   {
+    "name": "Kazanç kalitesi",
+    "rows": [
+     {
+      "metric": "Nakit dönüşümü",
+      "value": "4.23×",
+      "note": "FCF / net kâr (TTM) — 1'e yakın iyi",
+      "tone": "green"
+     },
+     {
+      "metric": "Hisse seyrelmesi",
+      "value": "+%3.6 y/y",
+      "note": "seyreltilmiş hisse sayısı — düşük/negatif iyi",
+      "tone": "amber"
+     },
+     {
+      "metric": "Rule of 40",
+      "value": "61",
+      "note": "büyüme % + FCF marjı — ≥40 kaliteli",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "name": "Bilanço",
+    "rows": [
+     {
+      "metric": "Serbest nakit akışı",
+      "value": "$251M",
+      "note": "marj %21",
+      "tone": "green"
+     },
+     {
+      "metric": "Net nakit (nakit − borç)",
+      "value": "$-426M",
+      "note": "nakit $881M · borç $1.3B",
+      "tone": "amber"
+     }
+    ]
+   }
+  ]
+ },
+ "valuation": [
+  {
+   "metric": "F/K (cari)",
+   "value": "278.2×",
+   "note": "son 12 ay kazancına göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "F/K (ileri)",
+   "value": "63.5×",
+   "note": "gelecek 12 ay tahminine göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/Satış",
+   "value": "16.2×",
+   "note": "firma değeri / yıllık satış",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/FAVÖK",
+   "value": "407.6×",
+   "note": "firma değeri / FAVÖK",
+   "tone": "gray"
+  },
+  {
+   "metric": "Fiyat/FCF",
+   "value": "66.1×",
+   "note": "piyasa değeri / serbest nakit akışı",
+   "tone": "gray"
+  }
+ ],
+ "beat_history": [
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat"
+ ],
+ "charts": {
+  "revenue": {
+   "labels": [
+    "Jun'25",
+    "Sep'25",
+    "Dec'25",
+    "Mar'26",
+    "Jun'26",
+    "Sep'26"
+   ],
+   "values": [
+    null,
+    0.9,
+    1.0,
+    1.0,
+    1.1,
+    1.2
+   ],
+   "unit": "$B"
+  },
+  "gross_margin": {
+   "labels": [
+    "Jun'25",
+    "Sep'25",
+    "Dec'25",
+    "Mar'26",
+    "Jun'26",
+    "Sep'26"
+   ],
+   "values": [
+    null,
+    80.1,
+    80.4,
+    79.2,
+    78.6,
+    80.2
+   ],
+   "unit": "%"
+  }
+ },
+ "news": [
+  {
+   "headline_tr": "RBC Capital Maintains Buy Rating and $270 Price Target for Datadog",
+   "source": "fiscal.ai",
+   "published": "2026-12-19",
+   "url": "https://www.futunn.com/en/options/DDOG261218C130000-US",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Datadog Insider Executes Share Sale",
+   "source": "fiscal.ai",
+   "published": "2026-12-17",
+   "url": "https://www.marketscreener.com/news/datadog-insider-sold-shares-worth-989-257-according-to-a-recent-sec-filing-ce7850dcdc8af124",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Mizuho Adjusts Price Target on Datadog to $275 From $310",
+   "source": "fiscal.ai",
+   "published": "2026-12-16",
+   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-datadog-to-275-from-310-ce7850dfd08cf621",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Datadog Insider Executes Stock Sale",
+   "source": "fiscal.ai",
+   "published": "2026-12-15",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/datadog-insider-verkaufte-aktien-im-wert-von-2-031-521-usd-wie-aus-einer-aktuellen-sec-meldung-herv-ce7850dfdd8df622",
+   "sentiment": "neu"
+  }
+ ],
+ "ai": null
+}

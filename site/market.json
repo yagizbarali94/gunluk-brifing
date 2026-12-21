@@ -1,6 +1,6 @@
 {
- "date": "2026-12-20",
- "generated_at": "2026-12-20T11:14:06+00:00",
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T13:35:30+00:00",
  "mock": false,
  "regime": {
   "label": "Nötr-olumlu — temkinli iyimser",
@@ -47,12 +47,12 @@
   "total": 3
  },
  "fear": {
-  "vix": 17.39,
+  "vix": 17.34,
   "vix3m": 20.29,
   "zone": "normal",
   "term": "contango",
   "tone": "green",
-  "vix_chg_5d": -25.2
+  "vix_chg_5d": -29.5
  },
  "breadth": {
   "rsp_3m": 1.1,
@@ -141,20 +141,20 @@
   "rows": [
    {
     "metric": "10 yıllık faiz",
-    "value": "%4.98",
-    "note": "son 1 ay +%2.5",
+    "value": "%5.01",
+    "note": "son 1 ay +%2.9",
     "tone": "gray"
    },
    {
     "metric": "Getiri eğrisi (10Y − 3ay)",
-    "value": "+0.69 puan",
+    "value": "+0.71 puan",
     "note": "normal (pozitif)",
     "tone": "gray"
    },
    {
     "metric": "Dolar endeksi (DXY)",
-    "value": "106.3",
-    "note": "son 1 ay +%3.9",
+    "value": "106.2",
+    "note": "son 1 ay +%4.4",
     "tone": "gray"
    },
    {
@@ -165,8 +165,8 @@
    },
    {
     "metric": "Petrol (WTI)",
-    "value": "$80.7",
-    "note": "son 1 ay -%11.2",
+    "value": "$81.3",
+    "note": "son 1 ay -%6.4",
     "tone": "gray"
    },
    {

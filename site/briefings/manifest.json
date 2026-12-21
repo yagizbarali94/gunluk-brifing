@@ -1,5 +1,19 @@
 [
  {
+  "id": "2026-12-21-upcoming",
+  "date": "2026-12-21",
+  "ticker": "DDOG",
+  "name": "Datadog, Inc.",
+  "slot": "upcoming"
+ },
+ {
+  "id": "2026-12-21-reported",
+  "date": "2026-12-21",
+  "ticker": "MDB",
+  "name": "MongoDB, Inc.",
+  "slot": "reported"
+ },
+ {
   "id": "2026-12-20-upcoming",
   "date": "2026-12-20",
   "ticker": "PLTR",
