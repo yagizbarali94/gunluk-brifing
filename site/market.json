@@ -1,6 +1,6 @@
 {
- "date": "2026-12-22",
- "generated_at": "2026-12-22T12:59:52+00:00",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T12:43:50+00:00",
  "mock": false,
  "regime": {
   "label": "Nötr-olumlu — temkinli iyimser",
@@ -47,12 +47,12 @@
   "total": 3
  },
  "fear": {
-  "vix": 17.69,
+  "vix": 17.22,
   "vix3m": 19.89,
   "zone": "normal",
   "term": "contango",
   "tone": "green",
-  "vix_chg_5d": -30.4
+  "vix_chg_5d": -32.2
  },
  "breadth": {
   "rsp_3m": 2.0,
@@ -153,8 +153,8 @@
    },
    {
     "metric": "Dolar endeksi (DXY)",
-    "value": "106.2",
-    "note": "son 1 ay +%3.9",
+    "value": "106.3",
+    "note": "son 1 ay +%4.0",
     "tone": "gray"
    },
    {
@@ -165,8 +165,8 @@
    },
    {
     "metric": "Petrol (WTI)",
-    "value": "$83.3",
-    "note": "son 1 ay -%3.2",
+    "value": "$82.1",
+    "note": "son 1 ay -%5.1",
     "tone": "gray"
    },
    {
