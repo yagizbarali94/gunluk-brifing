@@ -1,44 +1,44 @@
 {
- "date": "2026-12-23",
- "generated_at": "2026-12-23T12:43:50+00:00",
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T12:50:09+00:00",
  "mock": false,
  "regime": {
   "label": "Nötr-olumlu — temkinli iyimser",
   "tone": "green",
-  "score": 1.5
+  "score": 0.5
  },
  "trend": {
   "rows": [
    {
     "ticker": "^GSPC",
     "name": "S&P 500",
-    "last": 7349.16,
-    "chg_1d": 0.66,
+    "last": 7378.44,
+    "chg_1d": 0.82,
     "above_50": false,
     "above_200": false,
-    "from_high": -6.0,
+    "from_high": -5.6,
     "state": "düşüş trendi",
     "tone": "amber"
    },
    {
     "ticker": "^NDX",
     "name": "Nasdaq 100",
-    "last": 27897.92,
-    "chg_1d": 0.26,
+    "last": 27865.04,
+    "chg_1d": 1.22,
     "above_50": true,
     "above_200": false,
-    "from_high": -10.7,
+    "from_high": -10.8,
     "state": "düşüş trendi",
     "tone": "amber"
    },
    {
     "ticker": "^RUT",
     "name": "Russell 2000",
-    "last": 2695.66,
-    "chg_1d": 0.32,
+    "last": 2688.78,
+    "chg_1d": 0.44,
     "above_50": false,
     "above_200": false,
-    "from_high": -12.1,
+    "from_high": -12.4,
     "state": "düşüş trendi",
     "tone": "amber"
    }
@@ -47,18 +47,18 @@
   "total": 3
  },
  "fear": {
-  "vix": 17.22,
-  "vix3m": 19.89,
+  "vix": 15.57,
+  "vix3m": 19.16,
   "zone": "normal",
   "term": "contango",
   "tone": "green",
-  "vix_chg_5d": -32.2
+  "vix_chg_5d": -23.6
  },
  "breadth": {
-  "rsp_3m": 2.0,
-  "spy_3m": -4.4,
-  "spread": 6.5,
-  "pct_sectors_above_200": 64,
+  "rsp_3m": 2.7,
+  "spy_3m": -4.5,
+  "spread": 7.2,
+  "pct_sectors_above_200": 73,
   "verdict": "geniş — yükseliş tabana yayılmış",
   "tone": "green"
  },
@@ -73,43 +73,49 @@
    {
     "ticker": "XLRE",
     "name": "Gayrimenkul",
-    "chg": -0.6,
+    "chg": 1.1,
+    "group": "defansif"
+   },
+   {
+    "ticker": "XLU",
+    "name": "Kamu hizmetleri",
+    "chg": -0.3,
     "group": "defansif"
    },
    {
     "ticker": "XLI",
     "name": "Sanayi",
-    "chg": -0.9,
-    "group": "döngüsel"
-   },
-   {
-    "ticker": "XLK",
-    "name": "Teknoloji",
-    "chg": -1.2,
-    "group": "döngüsel"
-   },
-   {
-    "ticker": "XLU",
-    "name": "Kamu hizmetleri",
-    "chg": -1.4,
-    "group": "defansif"
-   },
-   {
-    "ticker": "XLE",
-    "name": "Enerji",
-    "chg": -1.6,
+    "chg": -1.1,
     "group": "döngüsel"
    },
    {
     "ticker": "XLY",
     "name": "Tüketici (döngüsel)",
-    "chg": -2.6,
+    "chg": -1.9,
+    "group": "döngüsel"
+   },
+   {
+    "ticker": "XLE",
+    "name": "Enerji",
+    "chg": -2.2,
     "group": "döngüsel"
    },
    {
     "ticker": "XLP",
     "name": "Tüketici (temel)",
-    "chg": -3.0,
+    "chg": -2.4,
+    "group": "defansif"
+   },
+   {
+    "ticker": "XLK",
+    "name": "Teknoloji",
+    "chg": -4.2,
+    "group": "döngüsel"
+   },
+   {
+    "ticker": "XLV",
+    "name": "Sağlık",
+    "chg": -4.5,
     "group": "defansif"
    },
    {
@@ -119,59 +125,53 @@
     "group": "döngüsel"
    },
    {
-    "ticker": "XLV",
-    "name": "Sağlık",
-    "chg": -5.1,
-    "group": "defansif"
-   },
-   {
     "ticker": "XLB",
     "name": "Malzeme",
-    "chg": -7.0,
+    "chg": -6.2,
     "group": "döngüsel"
    }
   ],
   "lookback_days": 30,
-  "tilt": "risk-açık — döngüseller önde",
-  "tone": "green",
-  "def_avg": -2.5,
-  "cyc_avg": -1.5
+  "tilt": "karışık — net liderlik yok",
+  "tone": "gray",
+  "def_avg": -1.5,
+  "cyc_avg": -1.8
  },
  "macro": {
   "rows": [
    {
     "metric": "10 yıllık faiz",
-    "value": "%5.01",
-    "note": "son 1 ay +%3.0",
+    "value": "%5.03",
+    "note": "son 1 ay +%0.6",
     "tone": "gray"
    },
    {
     "metric": "Getiri eğrisi (10Y − 3ay)",
-    "value": "+0.71 puan",
+    "value": "+0.69 puan",
     "note": "normal (pozitif)",
     "tone": "gray"
    },
    {
     "metric": "Dolar endeksi (DXY)",
-    "value": "106.3",
-    "note": "son 1 ay +%4.0",
+    "value": "106.2",
+    "note": "son 1 ay +%2.9",
     "tone": "gray"
    },
    {
     "metric": "Altın",
     "value": "$331",
-    "note": "son 1 ay -%12.7",
+    "note": "son 1 ay -%9.3",
     "tone": "gray"
    },
    {
     "metric": "Petrol (WTI)",
-    "value": "$82.1",
-    "note": "son 1 ay -%5.1",
+    "value": "$80.6",
+    "note": "son 1 ay -%9.1",
     "tone": "gray"
    },
    {
     "metric": "Kredi iştahı (HYG)",
-    "value": "-%0.7",
+    "value": "-%0.4",
     "note": "yüksek getirili tahvil zayıf — kredi stresine dikkat",
     "tone": "amber"
    }
