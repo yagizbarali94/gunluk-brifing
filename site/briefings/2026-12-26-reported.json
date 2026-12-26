@@ -1,0 +1,313 @@
+{
+ "date": "2026-12-26",
+ "slot": "reported",
+ "generated_at": "2026-12-26T11:58:22+00:00",
+ "mock": false,
+ "ticker": "MU",
+ "company": {
+  "name": "Micron Technology, Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "market_cap": 859512700928
+ },
+ "why_today": {
+  "reason_code": "rotation",
+  "text": "Sıralı rotasyon — düzenli check-up"
+ },
+ "price": {
+  "last": 760.19,
+  "change_pct": -0.95
+ },
+ "earnings_calendar": {
+  "last_date": "2026-12-17",
+  "next_date": "2027-03-24",
+  "last_label": "17 Aralık",
+  "next_label": "24 Mart",
+  "days_to_next": 88,
+  "progress_pct": 9
+ },
+ "kpi": [
+  {
+   "label": "Gelir (çeyrek)",
+   "value": "$63.6B",
+   "sub": "+%366 y/y",
+   "tone": "pos"
+  },
+  {
+   "label": "EPS",
+   "value": "$39.93",
+   "sub": "Beat · beklenti $38.44",
+   "tone": "pos"
+  },
+  {
+   "label": "Brüt marj",
+   "value": "veri yok",
+   "sub": "ç/ç veri yok",
+   "tone": "neutral"
+  },
+  {
+   "label": "Serbest nakit akışı",
+   "value": "$32.9B",
+   "sub": "marj %52",
+   "tone": "pos"
+  }
+ ],
+ "karne": {
+  "template": "derin şablon v2",
+  "period_label": "Son bilanço: 17 Aralık",
+  "groups": [
+   {
+    "name": "Büyüme",
+    "rows": [
+     {
+      "metric": "Gelir",
+      "value": "$63.6B",
+      "note": "+%366 y/y",
+      "tone": "green",
+      "spark": [
+       null,
+       13.64,
+       23.86,
+       41.46,
+       54.23,
+       63.61
+      ],
+      "spark_unit": "$B gelir"
+     },
+     {
+      "metric": "Net kâr",
+      "value": "veri yok",
+      "note": "y/y veri yok",
+      "tone": "gray",
+      "spark": [
+       null,
+       38.4,
+       57.8,
+       68.1,
+       69.5,
+       null
+      ],
+      "spark_unit": "% net marj"
+     },
+     {
+      "metric": "EPS",
+      "value": "$39.93",
+      "note": "beklenti $38.44 — üstünde",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "name": "Kârlılık",
+    "rows": [
+     {
+      "metric": "Brüt marj",
+      "value": "veri yok",
+      "note": "ç/ç veri yok",
+      "tone": "gray",
+      "spark": [
+       null,
+       56.0,
+       74.4,
+       84.6,
+       86.8,
+       null
+      ],
+      "spark_unit": "%"
+     },
+     {
+      "metric": "Faaliyet marjı",
+      "value": "veri yok",
+      "note": "y/y veri yok",
+      "tone": "gray",
+      "spark": [
+       null,
+       45.0,
+       67.6,
+       80.4,
+       80.7,
+       null
+      ],
+      "spark_unit": "%"
+     }
+    ]
+   },
+   {
+    "name": "Sermaye getirisi",
+    "rows": [
+     {
+      "metric": "ROIC",
+      "value": "veri yok",
+      "note": "yatırılan sermaye getirisi (NOPAT)",
+      "tone": "gray"
+     },
+     {
+      "metric": "Özkaynak getirisi (ROE)",
+      "value": "%104.5",
+      "note": "net kâr / özkaynak",
+      "tone": "green"
+     },
+     {
+      "metric": "Aktif getirisi (ROA)",
+      "value": "%51.9",
+      "note": "net kâr / toplam varlık",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "name": "Kazanç kalitesi",
+    "rows": [
+     {
+      "metric": "Nakit dönüşümü",
+      "value": "veri yok",
+      "note": "FCF / net kâr (TTM) — 1'e yakın iyi",
+      "tone": "gray"
+     },
+     {
+      "metric": "Hisse seyrelmesi",
+      "value": "+%0.7 y/y",
+      "note": "seyreltilmiş hisse sayısı — düşük/negatif iyi",
+      "tone": "gray"
+     },
+     {
+      "metric": "Rule of 40",
+      "value": "398",
+      "note": "büyüme % + FCF marjı — ≥40 kaliteli",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "name": "Bilanço",
+    "rows": [
+     {
+      "metric": "Serbest nakit akışı",
+      "value": "$32.9B",
+      "note": "marj %52",
+      "tone": "green"
+     },
+     {
+      "metric": "Net nakit (nakit − borç)",
+      "value": "$33.2B",
+      "note": "nakit $38.4B · borç $5.2B",
+      "tone": "green"
+     }
+    ]
+   }
+  ]
+ },
+ "valuation": [
+  {
+   "metric": "F/K (cari)",
+   "value": "6.9×",
+   "note": "son 12 ay kazancına göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "F/K (ileri)",
+   "value": "3.7×",
+   "note": "gelecek 12 ay tahminine göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/Satış",
+   "value": "4.3×",
+   "note": "firma değeri / yıllık satış",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/FAVÖK",
+   "value": "5.1×",
+   "note": "firma değeri / FAVÖK",
+   "tone": "gray"
+  },
+  {
+   "metric": "Fiyat/FCF",
+   "value": "14.6×",
+   "note": "piyasa değeri / serbest nakit akışı",
+   "tone": "gray"
+  }
+ ],
+ "beat_history": [
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "beat"
+ ],
+ "charts": {
+  "revenue": {
+   "labels": [
+    "Aug'25",
+    "Nov'25",
+    "Feb'26",
+    "May'26",
+    "Aug'26",
+    "Nov'26"
+   ],
+   "values": [
+    null,
+    13.6,
+    23.9,
+    41.5,
+    54.2,
+    63.6
+   ],
+   "unit": "$B"
+  },
+  "gross_margin": {
+   "labels": [
+    "Aug'25",
+    "Nov'25",
+    "Feb'26",
+    "May'26",
+    "Aug'26",
+    "Nov'26"
+   ],
+   "values": [
+    null,
+    56.0,
+    74.4,
+    84.6,
+    86.8,
+    null
+   ],
+   "unit": "%"
+  }
+ },
+ "news": [
+  {
+   "headline_tr": "Micron Technology Completes $200 Million Equity Investment in Wolfspeed",
+   "source": "fiscal.ai",
+   "published": "2026-12-24",
+   "url": "https://www.moomoo.com/hant/news/post/1008518859/micron-s-wolfspeed-deal-bolsters-its-ai-central-banker-ambitions",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Micron Extends Long-Term Memory Supply Agreements to Seven Years",
+   "source": "fiscal.ai",
+   "published": "2026-12-24",
+   "url": "https://www.moomoo.com/news/post/1008495167/is-the-memory-cycle-peak-theory-untenable-top-three-players",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Micron Director Executes Insider Stock Sale",
+   "source": "fiscal.ai",
+   "published": "2026-12-24",
+   "url": "https://news.futunn.com/hk/post/1008225183/micron-technology-insider-sold-shares-worth-3916185-according-to-a",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Phillip Securities Adjusts Price Target on Micron Technology to $1,800 From $1,950",
+   "source": "fiscal.ai",
+   "published": "2026-12-23",
+   "url": "https://www.marketscreener.com/news/phillip-securities-adjusts-price-target-on-micron-technology-to-1-800-from-1-950-ce7959dadd81f62d",
+   "sentiment": "neu"
+  }
+ ],
+ "ai": null
+}
