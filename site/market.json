@@ -1,6 +1,6 @@
 {
- "date": "2026-12-26",
- "generated_at": "2026-12-26T11:58:28+00:00",
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T12:09:05+00:00",
  "mock": false,
  "regime": {
   "label": "Nötr-olumlu — temkinli iyimser",
@@ -165,8 +165,8 @@
    },
    {
     "metric": "Petrol (WTI)",
-    "value": "$80.9",
-    "note": "son 1 ay -%8.8",
+    "value": "$80.6",
+    "note": "son 1 ay -%9.1",
     "tone": "gray"
    },
    {
