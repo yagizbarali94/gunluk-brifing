@@ -1,5 +1,19 @@
 [
  {
+  "id": "2026-12-31-upcoming",
+  "date": "2026-12-31",
+  "ticker": "NET",
+  "name": "Cloudflare, Inc.",
+  "slot": "upcoming"
+ },
+ {
+  "id": "2026-12-31-reported",
+  "date": "2026-12-31",
+  "ticker": "META",
+  "name": "Meta Platforms, Inc.",
+  "slot": "reported"
+ },
+ {
   "id": "2026-12-30-upcoming",
   "date": "2026-12-30",
   "ticker": "MU",
