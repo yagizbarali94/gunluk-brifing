@@ -1,0 +1,313 @@
+{
+ "date": "2027-01-01",
+ "slot": "upcoming",
+ "generated_at": "2027-01-01T13:59:01+00:00",
+ "mock": false,
+ "ticker": "AMZN",
+ "company": {
+  "name": "Amazon.com, Inc.",
+  "sector": "Consumer Cyclical",
+  "industry": "Internet Retail",
+  "market_cap": 2919763279872
+ },
+ "why_today": {
+  "reason_code": "rotation",
+  "text": "Sıralı rotasyon — düzenli check-up"
+ },
+ "price": {
+  "last": 270.02,
+  "change_pct": -0.69
+ },
+ "earnings_calendar": {
+  "last_date": "2026-10-29",
+  "next_date": "2027-02-04",
+  "last_label": "29 Ekim",
+  "next_label": "4 Şubat",
+  "days_to_next": 34,
+  "progress_pct": 65
+ },
+ "kpi": [
+  {
+   "label": "Gelir (çeyrek)",
+   "value": "$201.9B",
+   "sub": "+%12 y/y",
+   "tone": "pos"
+  },
+  {
+   "label": "EPS",
+   "value": "$1.89",
+   "sub": "Miss · beklenti $1.96",
+   "tone": "neg"
+  },
+  {
+   "label": "Brüt marj",
+   "value": "%53.2",
+   "sub": "ç/ç veri yok",
+   "tone": "neutral"
+  },
+  {
+   "label": "Serbest nakit akışı",
+   "value": "$-34.8B",
+   "sub": "marj %-17",
+   "tone": "neg"
+  }
+ ],
+ "karne": {
+  "template": "derin şablon v2",
+  "period_label": "Son bilanço: 29 Ekim",
+  "groups": [
+   {
+    "name": "Büyüme",
+    "rows": [
+     {
+      "metric": "Gelir",
+      "value": "$201.9B",
+      "note": "+%12 y/y",
+      "tone": "gray",
+      "spark": [
+       null,
+       180.17,
+       213.39,
+       181.52,
+       200.61,
+       201.94
+      ],
+      "spark_unit": "$B gelir"
+     },
+     {
+      "metric": "Net kâr",
+      "value": "$20.7B",
+      "note": "-%2 y/y",
+      "tone": "amber",
+      "spark": [
+       null,
+       11.8,
+       9.9,
+       16.7,
+       null,
+       10.2
+      ],
+      "spark_unit": "% net marj"
+     },
+     {
+      "metric": "EPS",
+      "value": "$1.89",
+      "note": "beklenti $1.96 — altında",
+      "tone": "amber"
+     }
+    ]
+   },
+   {
+    "name": "Kârlılık",
+    "rows": [
+     {
+      "metric": "Brüt marj",
+      "value": "%53.2",
+      "note": "ç/ç veri yok",
+      "tone": "gray",
+      "spark": [
+       null,
+       50.8,
+       48.5,
+       51.8,
+       null,
+       53.2
+      ],
+      "spark_unit": "%"
+     },
+     {
+      "metric": "Faaliyet marjı",
+      "value": "%13.9",
+      "note": "+4.2 puan y/y",
+      "tone": "green",
+      "spark": [
+       null,
+       9.7,
+       11.7,
+       13.1,
+       null,
+       13.9
+      ],
+      "spark_unit": "%"
+     }
+    ]
+   },
+   {
+    "name": "Sermaye getirisi",
+    "rows": [
+     {
+      "metric": "ROIC",
+      "value": "veri yok",
+      "note": "yatırılan sermaye getirisi (NOPAT)",
+      "tone": "gray"
+     },
+     {
+      "metric": "Özkaynak getirisi (ROE)",
+      "value": "%27.4",
+      "note": "net kâr / özkaynak",
+      "tone": "green"
+     },
+     {
+      "metric": "Aktif getirisi (ROA)",
+      "value": "%6.6",
+      "note": "net kâr / toplam varlık",
+      "tone": "gray"
+     }
+    ]
+   },
+   {
+    "name": "Kazanç kalitesi",
+    "rows": [
+     {
+      "metric": "Nakit dönüşümü",
+      "value": "veri yok",
+      "note": "FCF / net kâr (TTM) — 1'e yakın iyi",
+      "tone": "gray"
+     },
+     {
+      "metric": "Hisse seyrelmesi",
+      "value": "+%0.8 y/y",
+      "note": "seyreltilmiş hisse sayısı — düşük/negatif iyi",
+      "tone": "gray"
+     },
+     {
+      "metric": "Rule of 40",
+      "value": "7",
+      "note": "büyüme % + FCF marjı — ≥40 kaliteli",
+      "tone": "amber"
+     }
+    ]
+   },
+   {
+    "name": "Bilanço",
+    "rows": [
+     {
+      "metric": "Serbest nakit akışı",
+      "value": "$-34.8B",
+      "note": "marj %-17",
+      "tone": "amber"
+     },
+     {
+      "metric": "Net nakit (nakit − borç)",
+      "value": "$-216.2B",
+      "note": "nakit $55.8B · borç $271.9B",
+      "tone": "amber"
+     }
+    ]
+   }
+  ]
+ },
+ "valuation": [
+  {
+   "metric": "F/K (cari)",
+   "value": "21.8×",
+   "note": "son 12 ay kazancına göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "F/K (ileri)",
+   "value": "24.7×",
+   "note": "gelecek 12 ay tahminine göre",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/Satış",
+   "value": "3.9×",
+   "note": "firma değeri / yıllık satış",
+   "tone": "gray"
+  },
+  {
+   "metric": "FD/FAVÖK",
+   "value": "16.9×",
+   "note": "firma değeri / FAVÖK",
+   "tone": "gray"
+  },
+  {
+   "metric": "Fiyat/FCF",
+   "value": "veri yok",
+   "note": "piyasa değeri / serbest nakit akışı",
+   "tone": "gray"
+  }
+ ],
+ "beat_history": [
+  "beat",
+  "beat",
+  "beat",
+  "beat",
+  "inline",
+  "beat",
+  "beat",
+  "miss"
+ ],
+ "charts": {
+  "revenue": {
+   "labels": [
+    "Jun'25",
+    "Sep'25",
+    "Dec'25",
+    "Mar'26",
+    "Jun'26",
+    "Sep'26"
+   ],
+   "values": [
+    null,
+    180.2,
+    213.4,
+    181.5,
+    200.6,
+    201.9
+   ],
+   "unit": "$B"
+  },
+  "gross_margin": {
+   "labels": [
+    "Jun'25",
+    "Sep'25",
+    "Dec'25",
+    "Mar'26",
+    "Jun'26",
+    "Sep'26"
+   ],
+   "values": [
+    null,
+    50.8,
+    48.5,
+    51.8,
+    null,
+    53.2
+   ],
+   "unit": "%"
+  }
+ },
+ "news": [
+  {
+   "headline_tr": "New E-commerce Consumer Protection Rules Take Effect in India",
+   "source": "fiscal.ai",
+   "published": "2027-01-01",
+   "url": "https://htsyndication.com/hindustan-delhi/article/amazon-flipkart-%E0%A4%B8%E0%A5%87-%E0%A4%95%E0%A4%B0%E0%A4%A4%E0%A5%87-%E0%A4%B9%E0%A5%88%E0%A4%82-%E0%A4%B6%E0%A5%89%E0%A4%AA%E0%A4%BF%E0%A4%82%E0%A4%97--%E0%A4%A8%E0%A4%8F-%E0%A4%B8%E0%A4%BE%E0%A4%B2-%E0%A4%B8%E0%A5%87-%E0%A4%AC%E0%A4%A6%E0%A4%B2-%E0%A4%97%E0%A4%8F-%E0%A4%AF%E0%A5%87-5-%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%2C-%E0%A4%85%E0%A4%AC-%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%9F-%E0%A4%95%E0%A5%87-%E0%A4%A8%E0%A4%BE%E0%A4%AE-%E0%A4%AA%E0%A4%B0-%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82-%E0%A4%B9%E0%A5%8B%E0%A4%97%E0%A4%BE-%E0%A4%A7%E0%A5%8B%E0%A4%96%E0%A4%BE/107586979",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "AWS to Increase Pricing for Reserved Nvidia B200 Capacity",
+   "source": "fiscal.ai",
+   "published": "2026-12-31",
+   "url": "https://www.moomoo.com/stock/AMZN-US?from=share&stockId=201277&a0v5la7bquf89=e95fb8733fb82b991zyvhe00m00b58mr&uy3ubftvh0u6o8=b9ec8c3ddfb4afd81a22b577bc89eec9&xnfrr0ncac=&cc4d76fdaf5=",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Amazon Schedules Next Project Kuiper Mission for January 7",
+   "source": "fiscal.ai",
+   "published": "2026-12-31",
+   "url": "https://www.marketscreener.com/news/amazon-says-next-leo-mission-to-launch-jan-7-ce7959d9da8cff23",
+   "sentiment": "neu"
+  },
+  {
+   "headline_tr": "Quantum X Labs Validates Encryption Technology via Amazon Braket",
+   "source": "fiscal.ai",
+   "published": "2026-12-30",
+   "url": "https://www.morningstar.com/news/globe-newswire/9903301/quantum-x-labs-validates-quantum-encryption-using-rigetti-technology-amid-us-government-push-to-address-emerging-quantum-cybersecurity-threats",
+   "sentiment": "neu"
+  }
+ ],
+ "ai": null
+}
