@@ -1,5 +1,19 @@
 [
  {
+  "id": "2027-01-02-upcoming",
+  "date": "2027-01-02",
+  "ticker": "NOW",
+  "name": "NOW",
+  "slot": "upcoming"
+ },
+ {
+  "id": "2027-01-02-reported",
+  "date": "2027-01-02",
+  "ticker": "CRM",
+  "name": "CRM",
+  "slot": "reported"
+ },
+ {
   "id": "2027-01-01-upcoming",
   "date": "2027-01-01",
   "ticker": "AMZN",
